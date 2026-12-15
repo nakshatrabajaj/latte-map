@@ -4,8 +4,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Perfect Iced Latte</title>
 <meta name="description" content="A world map of cafes worth crossing town for: double-shot iced lattes, serious matcha, cinnamon rolls and beautiful rooms.">
-<meta name="theme-color" content="#f7f1e6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#191210" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbf6f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#170c15" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -18,39 +18,40 @@
 <style>
 /* Layout: single-screen cafe atlas — header band, search, custom map canvas, bottom cafe rail. */
 :root{
-  --paper:#f7f1e6;        /* steamed-milk cream */
-  --paper-2:#eee4d2;      /* foam */
-  --ink:#2a1d14;          /* espresso */
-  --ink-soft:#6f5b47;     /* medium roast */
-  --caramel:#b4722c;      /* accent */
-  --caramel-deep:#8a5420;
-  --rose:#b85c5c;         /* spots you add */
-  --gold:#9c7a1e;         /* anchor hearts */
+  --paper:#fbf6f1;        /* Mars cream */
+  --paper-2:#f3e9e6;
+  --ink:#241326;          /* plum black */
+  --ink-soft:#6d5566;
+  --caramel:#60274b;      /* accent: Mars plum */
+  --caramel-deep:#6e2d56;
+  --rose:#b4507e;         /* spots you add */
+  --gold:#a8842a;         /* anchor hearts */
   --live:#4f7363;         /* live picks */
-  --card:#fffdf8;
-  --line:#ddd0b9;
-  --ring:#e3d6c0;
-  --pin-label:#fffdf8;
-  --glass:rgba(255,253,248,0.72); /* floating chrome over the map */
-  --studio:#6f5a86;       /* class-studio pins */
-  --shadow:0 10px 30px rgba(42,29,20,.14);
+  --card:#ffffff;
+  --line:#eadde4;
+  --ring:#f1e6ec;
+  --pin-label:#ffffff;
+  --glass:rgba(255,255,255,0.74); /* floating chrome over the map */
+  --studio:#2d3f66;       /* class-studio pins: Mars navy */
+  --navy:#1f2b47;
+  --shadow:0 10px 30px rgba(36,19,38,.14);
   --f-display:"Fraunces",Georgia,"Times New Roman",serif;
   --f-body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --paper:#191210; --paper-2:#211812; --ink:#f1e8da; --ink-soft:#b3a18c;
-    --caramel:#d79a50; --caramel-deep:#e8b069; --rose:#d98a8a; --gold:#d4b254;
-    --live:#8fb8a5; --card:#241a14; --line:#3d2f23; --ring:#33271d;
-    --pin-label:#241a14; --glass:rgba(36,26,20,0.66); --studio:#b9a0d6; --shadow:0 10px 30px rgba(0,0,0,.45);
+    --paper:#170c15; --paper-2:#1f1220; --ink:#f6ede6; --ink-soft:#c4aebb;
+    --caramel:#9c4579; --caramel-deep:#eab9d4; --rose:#e09ab9; --gold:#d4b254;
+    --live:#8fb8a5; --card:#221421; --line:#3e2638; --ring:#2e1c2b;
+    --pin-label:#221421; --glass:rgba(34,20,33,0.68); --studio:#9fb0d8; --shadow:0 10px 30px rgba(0,0,0,.45);
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --paper:#191210; --paper-2:#211812; --ink:#f1e8da; --ink-soft:#b3a18c;
-  --caramel:#d79a50; --caramel-deep:#e8b069; --rose:#d98a8a; --gold:#d4b254;
-  --live:#8fb8a5; --card:#241a14; --line:#3d2f23; --ring:#33271d;
-  --pin-label:#241a14; --glass:rgba(36,26,20,0.66); --studio:#b9a0d6; --shadow:0 10px 30px rgba(0,0,0,.45);
+  --paper:#170c15; --paper-2:#1f1220; --ink:#f6ede6; --ink-soft:#c4aebb;
+  --caramel:#9c4579; --caramel-deep:#eab9d4; --rose:#e09ab9; --gold:#d4b254;
+  --live:#8fb8a5; --card:#221421; --line:#3e2638; --ring:#2e1c2b;
+  --pin-label:#221421; --glass:rgba(34,20,33,0.68); --studio:#9fb0d8; --shadow:0 10px 30px rgba(0,0,0,.45);
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -272,7 +273,7 @@ h1 .amp{font-style:italic; color:var(--caramel)}
   font-size:14px; font-weight:700; padding:13px 18px; cursor:pointer; box-shadow:var(--shadow);
 }
 #overlay{
-  position:fixed; inset:0; z-index:50; background:rgba(26,17,11,.45);
+  position:fixed; inset:0; z-index:50; background:rgba(23,12,21,.45);
   display:flex; align-items:flex-end; justify-content:center;
   opacity:0; pointer-events:none; transition:opacity 250ms ease;
 }
@@ -315,11 +316,11 @@ button,a{touch-action:manipulation}
 #map{-webkit-user-select:none; user-select:none; -webkit-touch-callout:none}
 
 /* ---------- cafe sheet (phones) ---------- */
-#sheetback{position:fixed; inset:0; z-index:44; background:rgba(26,17,11,.28); opacity:0; pointer-events:none; transition:opacity 250ms ease}
+#sheetback{position:fixed; inset:0; z-index:44; background:rgba(23,12,21,.28); opacity:0; pointer-events:none; transition:opacity 250ms ease}
 #sheetback.on{opacity:1; pointer-events:auto}
 #sheet{
   position:fixed; left:0; right:0; bottom:0; z-index:45; background:var(--card);
-  border-radius:22px 22px 0 0; box-shadow:0 -10px 30px rgba(42,29,20,.18);
+  border-radius:22px 22px 0 0; box-shadow:0 -10px 30px rgba(36,19,38,.18);
   padding:6px max(18px,env(safe-area-inset-right,0px)) calc(18px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));
   max-height:78%; overflow-y:auto; overscroll-behavior:contain; touch-action:pan-y;
   transform:translateY(105%); visibility:hidden;
@@ -357,7 +358,7 @@ button,a{touch-action:manipulation}
     padding:10px 0 calc(env(safe-area-inset-bottom,0px) + 10px);
     background:var(--glass); border-top:1px solid var(--line); border-radius:22px 22px 0 0;
     -webkit-backdrop-filter:blur(18px) saturate(160%); backdrop-filter:blur(18px) saturate(160%);
-    box-shadow:0 -8px 24px rgba(42,29,20,.10); touch-action:pan-x;
+    box-shadow:0 -8px 24px rgba(36,19,38,.10); touch-action:pan-x;
   }
   #rail{order:1; padding:0}
   .filters{padding:0 14px 8px}
@@ -424,8 +425,8 @@ footer{display:none!important}
 #areas text{font-family:var(--f-display)!important;font-style:italic;letter-spacing:.04em!important;text-transform:none!important;fill:var(--mapink)!important;opacity:.95!important}
 }
 @media (max-width:720px){
-#stage{--paper:#efe2c9;--ink:#2b1d14;--pin-label:#2b1d14;--mapink:#6b4c36;background:radial-gradient(120% 90% at 30% 10%,#f6ecd8,#e8d7b8)!important;border-color:#cdb894!important}
-#stage::after{content:"";position:absolute;inset:9px;border:1px solid rgba(107,76,54,.35);border-radius:19px;pointer-events:none;z-index:2}
+#stage{--paper:#f6ece6;--ink:#241326;--pin-label:#241326;--mapink:#7d5a70;background:radial-gradient(120% 90% at 30% 10%,#fffaf5,#f1e4de)!important;border-color:#dcc8d2!important}
+#stage::after{content:"";position:absolute;inset:9px;border:1px solid rgba(96,39,75,.25);border-radius:19px;pointer-events:none;z-index:2}
 }
 #stage #empty{padding-top:44px!important;justify-content:flex-start}
 
@@ -631,6 +632,14 @@ function markActiveChip(slug){
 }
 
 window.__latteGo = function(slug){ goCity(slug); };
+window.__latteHome = function(){
+  S.cityData=null; S.live=false; S.selected=null; S.fitData=null; S.mode="cafes"; S.filter="all";
+  markActiveChip(""); setLoading(null);
+  var sh=document.getElementById("sheet"); if(sh&&sh.classList.contains("on")){ var sb=document.getElementById("sheetback"); if(sb) sb.click(); }
+  showEmpty("Where are you today?", "Pick a city or search for one. Every pin is scored on the same taste: double-shot iced lattes, serious matcha, cinnamon rolls, beautiful rooms.");
+  document.querySelectorAll(".hero").forEach(function(h){ h.style.display="none"; });
+  window.scrollTo(0,0);
+};
 function goCity(slug){
   var meta = S.index.find(function(c){ return c.slug===slug; });
   if(!meta) return;
@@ -1194,6 +1203,7 @@ function viewInsets(rect){
 function renderAll(){
   if(!S.cityData) return;
   $("empty").hidden=true;
+  if(window.__latteSync) window.__latteSync();
   $("mapbadge").hidden=false;
   $("zoomui").hidden=false;
   $("rail").hidden=false;
@@ -1353,13 +1363,13 @@ renderMap=function(){
   placeLabels([].slice.call(mapEl.querySelectorAll("#areas text")), function(t,d,e){ t.setAttribute("y", parseFloat(t.getAttribute("y"))+d*u); t.setAttribute("x", parseFloat(t.getAttribute("x"))+(e||0)*u); });
 };
 
-var TINTS=["#e3c9a0","#dcc0b0","#d8d2ae","#e6c2b1","#cfd3b6","#e0cba0"];
+var TINTS=["#ecd3df","#dfdaee","#f1dcd2","#d8dfee","#ead8e4","#f3e3d6"];
 STYLE.draw=function(bg,cafes,areas){
   var u=px(), pad=u*34;
   areas.forEach(function(a,i){
     var h=hull(a.pts), c=TINTS[i%TINTS.length];
     sv("path",{d:pathOf(h),fill:c,stroke:c,"stroke-width":pad*2,"stroke-linejoin":"round","stroke-linecap":"round",opacity:.85},bg);
-    sv("path",{d:pathOf(h),fill:"none",stroke:"#8a6a4e","stroke-width":pad*2+u*2,"stroke-linejoin":"round","stroke-linecap":"round",opacity:.0},bg);
+    sv("path",{d:pathOf(h),fill:"none",stroke:"#7d5a70","stroke-width":pad*2+u*2,"stroke-linejoin":"round","stroke-linecap":"round",opacity:.0},bg);
   });
   addDeco(COMPASS+scaleBar());
 };
@@ -1368,37 +1378,49 @@ STYLE.draw=function(bg,cafes,areas){
 </script>
 
 <style>
-/* opening screen: spin the saucer (phones) */
+/* opening screen: spin the saucer with Mars (phones) */
 #saucer{display:none}
+#homebtn{display:none}
 @media (max-width:720px){
-#stage #empty{color:#2b1d14}
-#stage #empty h2{color:#2b1d14}
-#stage #empty p{color:#6f5b47}
-body.opening #stage{height:var(--oh,600px)!important}
-body.opening #stage #empty{padding:30px 22px 0!important;gap:0;justify-content:flex-start}
+#stage #empty{color:#241326}
+#stage #empty h2{color:#241326}
+#stage #empty p{color:#6d5566}
+/* first screen: the saucer fills the whole screen on Mars plum */
+html.opening,body.opening{background:#60274b!important;overflow:hidden!important;height:100%!important}
+body.opening header,body.opening .searchwrap,body.opening .hero,body.opening #dock{display:none!important}
+body.opening #stage{position:fixed!important;inset:0!important;height:auto!important;margin:0!important;border:0!important;border-radius:0!important;z-index:20!important;
+  background:radial-gradient(130% 75% at 50% 18%,#76325e 0%,#60274b 55%,#4c1d3b 100%)!important}
+body.opening #stage::after,body.opening #map,body.opening #zoomui,body.opening .mapdeco{display:none!important}
+body.opening #stage #empty{padding:calc(env(safe-area-inset-top,0px) + 34px) 22px 0!important;gap:0;justify-content:flex-start}
 body.opening #empty .cup{display:none}
-body.opening #empty h2{font-size:19px;font-weight:600}
+body.opening #stage #empty h2{font-size:19px;font-weight:600;color:#f3dfe9}
 body.opening #empty > p{display:none}
 body.opening #saucer{display:block;position:absolute;inset:0;pointer-events:none}
-#saucer .pick{position:relative;z-index:2;margin-top:62px;text-align:center;pointer-events:auto}
-#saucer .big{font:italic 500 46px/1.02 var(--f-display);letter-spacing:-.02em;color:#2b1d14}
-#saucer .meta{color:#6f5b47;font-size:16px;margin-top:6px}
-#saucer .go{margin-top:14px;height:46px;padding:0 24px;border:0;border-radius:23px;background:#612b42;color:#fff4ea;font:600 16px var(--f-body);cursor:pointer}
+body.opening #addbtn{background:#1f2b47!important;color:#fbf6f1!important;box-shadow:0 10px 26px rgba(20,8,18,.4)!important}
+#saucer .pick{position:relative;z-index:2;margin-top:calc(env(safe-area-inset-top,0px) + 66px);text-align:center;pointer-events:auto}
+#saucer .big{font:italic 500 46px/1.02 var(--f-display);letter-spacing:-.02em;color:#fffaf3}
+#saucer .meta{color:#e6cada;font-size:16px;margin-top:6px}
+#saucer .go{margin-top:14px;height:46px;padding:0 24px;border:0;border-radius:23px;background:#fffaf3;color:#60274b;font:700 16px var(--f-body);cursor:pointer;box-shadow:0 6px 18px rgba(20,8,18,.25)}
 #saucer .go:active{transform:scale(.96)}
-#saucer .go:focus-visible,#saucer .dog:focus-visible{outline:3px solid #b4722c;outline-offset:3px}
+#saucer .go:focus-visible,#saucer .dog:focus-visible,#homebtn:focus-visible{outline:3px solid #f3dfe9;outline-offset:3px}
 #saucer .wheel{position:absolute;left:50%;border-radius:50%;pointer-events:auto;touch-action:none;cursor:grab;
-  background:radial-gradient(circle,#fffdf8 0 44%,#cdb894 44.3% 44.7%,#fbf5ea 45% 69%,#cdb894 69.3% 69.6%,#fffdf8 70%);
-  border:1px solid #cdb894;box-shadow:0 -6px 30px rgba(107,76,54,.18)}
-#saucer .wheel span{position:absolute;left:50%;top:50%;transform-origin:0 0;white-space:nowrap;color:#6f5b47;font-family:var(--f-body);font-weight:500}
-#saucer .wheel span.on{color:#2b1d14;font-weight:700}
-#saucer .notch{display:none;position:absolute;left:50%;width:0;height:0;margin-left:-9px;border:9px solid transparent;border-top:12px solid #b4722c;pointer-events:none}
-#saucer .dog{position:absolute;z-index:3;left:50%;border-radius:50%;border:0;padding:0;background:#60274b center/cover;box-shadow:0 8px 22px rgba(42,29,20,.3),0 0 0 6px #fffdf8,0 0 0 7px #cdb894;pointer-events:auto;cursor:pointer}
-#saucer .hint{position:absolute;left:0;right:0;text-align:center;font-size:13px;color:#6f5b47}
-#saucer.short .pick{margin-top:56px}
-#saucer.short .big{font-size:34px}
+  background:radial-gradient(circle,#ffffff 0 44%,#e3cfd9 44.3% 44.7%,#fbf4ee 45% 69%,#e3cfd9 69.3% 69.6%,#ffffff 70%);
+  border:1px solid #e3cfd9;box-shadow:0 -10px 40px rgba(20,8,18,.35)}
+#saucer .wheel span{position:absolute;left:50%;top:50%;transform-origin:0 0;white-space:nowrap;color:#8f6f84;font-family:var(--f-body);font-weight:500}
+#saucer .wheel span.on{color:#60274b;font-weight:700}
+#saucer .notch{display:none}
+#saucer .dog{position:absolute;z-index:3;left:50%;border-radius:50%;border:0;padding:0;background:#60274b center/cover;box-shadow:0 8px 22px rgba(36,19,38,.3),0 0 0 6px #ffffff,0 0 0 7px #e3cfd9;pointer-events:auto;cursor:pointer}
+#saucer .hint{position:absolute;left:0;right:0;text-align:center;font-size:13px;color:#8f6f84}
+#saucer.short .pick{margin-top:calc(env(safe-area-inset-top,0px) + 64px)}
+#saucer.short .big{font-size:36px}
 #saucer.short .meta{font-size:14px;margin-top:2px}
 #saucer.short .go{height:40px;margin-top:10px;font-size:15px}
-#saucer.short .hint{display:none}
+/* city view: a way back to Mars */
+body.incity #homebtn{display:flex;align-items:center;gap:2px;flex:none;height:48px;padding:0 6px 0 8px;border-radius:24px;border:1px solid var(--line);background:var(--card);color:var(--caramel);cursor:pointer}
+#homebtn img{width:34px;height:34px;border-radius:50%;display:block}
+#homebtn svg{display:block}
+body.incity .searchrow{display:flex!important;gap:10px;align-items:center}
+body.incity .searchrow .searchbox{flex:1;min-width:0}
 }
 </style>
 <script>
@@ -1424,7 +1446,7 @@ function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){ ret
 var root=document.createElement("div"); root.id="saucer";
 root.innerHTML='<div class="pick" aria-live="polite"><div class="big" id="sc-big"></div><div class="meta" id="sc-meta"></div><button class="go" id="sc-go" type="button"></button></div>'+
   '<div class="notch" id="sc-notch"></div><div class="wheel" id="sc-wheel" role="listbox" aria-label="Spin to pick a city"></div>'+
-  '<button class="dog" id="sc-dog" type="button" aria-label="Open the city on the saucer"></button><div class="hint" id="sc-hint">Spin the saucer</div>';
+  '<button class="dog" id="sc-dog" type="button" aria-label="Mars. Tap to open the city on the saucer"></button><div class="hint" id="sc-hint">Spin the saucer, then tap Mars</div>';
 empty.appendChild(root);
 empty.querySelector("h2").textContent="Where are you today?";
 var wheel=root.querySelector("#sc-wheel"), dog=root.querySelector("#sc-dog"), notch=root.querySelector("#sc-notch"), hint=root.querySelector("#sc-hint");
@@ -1434,23 +1456,26 @@ var cities=[], spans=[], step=0, a=0, cur=-1, sp=null, R=280, built=false, spun=
 var H2=empty.querySelector("h2");
 function openingOn(){ return !empty.hidden && H2.textContent==="Where are you today?"; }
 function sizeStage(){
-  if(!phone.matches){ document.body.classList.remove("opening"); return; }
-  document.body.classList.toggle("opening", openingOn());
-  if(!openingOn()) return;
-  var top=stage.getBoundingClientRect().top+window.scrollY;
-  var h=Math.max(430, window.innerHeight-top-92);
-  document.documentElement.style.setProperty("--oh", h+"px");
-  layout(h);
+  var ph=phone.matches, op=ph&&openingOn(), S=window.__latteS;
+  document.body.classList.toggle("opening", op);
+  document.documentElement.classList.toggle("opening", op);
+  document.body.classList.toggle("incity", ph && !op);
+  if(!op) return;
+  layout(stage.clientHeight);
 }
 var meas=null;
 function textW(s,px){ meas=meas||document.createElement("canvas").getContext("2d"); meas.font="500 "+px+"px "+getComputedStyle(spans[0]||document.body).fontFamily; return meas.measureText(s).width; }
 function layout(h){
   if(!cities.length) return;
-  root.classList.toggle("short", h<560);
-  var w=stage.clientWidth, cup=Math.round(Math.min(h<560?104:132,w*.36));
+  root.classList.toggle("short", h<700);
+  var w=stage.clientWidth, cup=Math.round(Math.min(h<700?110:(h>860?150:132),w*.36));
   var pick=root.querySelector(".pick"), pb=pick.offsetTop+pick.offsetHeight;
-  var cy=h-cup/2-(h<560?14:26);            // saucer centre, with the cup sitting on it
-  R=Math.max(140, Math.min(300, cy-pb-30)); // label ring radius
+  var add=document.getElementById("addbtn"), sr=stage.getBoundingClientRect(), ar=add?add.getBoundingClientRect():null;
+  var floor=(ar&&ar.height)?(ar.top-sr.top-16):(h-14);
+  var cy=floor-cup/2-8;                     // saucer centre, with Mars sitting above Add a spot
+  pick.style.transform="";
+  R=Math.max(140, Math.min(320, cy-pb-30));
+  var spare=(cy-R-46)-24-pb; if(spare>0) pick.style.transform="translateY("+Math.round(spare/2)+"px)"; // label ring radius
   var Dm=Math.round((R+46)*2);
   wheel.style.width=wheel.style.height=Dm+"px"; wheel.style.marginLeft=(-Dm/2)+"px"; wheel.style.top=(cy-Dm/2)+"px";
   dog.style.width=dog.style.height=cup+"px"; dog.style.marginLeft=(-cup/2)+"px"; dog.style.top=(cy-cup/2)+"px";
@@ -1512,6 +1537,20 @@ wheel.addEventListener("keydown",function(e){ if(e.key==="ArrowRight"||e.key==="
 new MutationObserver(sizeStage).observe(empty,{attributes:true,attributeFilter:["hidden"]});
 new MutationObserver(sizeStage).observe(H2,{childList:true,characterData:true,subtree:true});
 window.addEventListener("resize",sizeStage);
+window.__latteSync=sizeStage;
+// a way back to the saucer from any city
+var home=document.createElement("button"); home.id="homebtn"; home.type="button";
+home.setAttribute("aria-label","Back to Mars and the saucer"); home.title="Back to the saucer";
+home.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><img src="icons/icon-192.png?v=mars" alt="">';
+var row=document.querySelector(".searchrow"); if(row) row.insertBefore(home,row.firstChild);
+function goHome(){ if(window.__latteHome) window.__latteHome(); }
+home.addEventListener("click",function(){ buzz(8); if(history.state&&history.state.latteCity){ history.back(); } else { goHome(); } });
+var wasOpening=true;
+new MutationObserver(function(){
+  if(empty.hidden && wasOpening && phone.matches){ try{ history.pushState({latteCity:1},""); }catch(e){} }
+  wasOpening=!empty.hidden;
+}).observe(empty,{attributes:true,attributeFilter:["hidden"]});
+window.addEventListener("popstate",function(){ if(!(history.state&&history.state.latteCity) && empty.hidden) goHome(); });
 phone.addEventListener&&phone.addEventListener("change",sizeStage);
 // remember the last city opened from anywhere (chips, search)
 new MutationObserver(function(){ var S=window.__latteS; if(empty.hidden&&S&&S.cityData&&S.cityData.slug&&!S.live){ try{ localStorage.setItem("tpil-last-city",S.cityData.slug); }catch(e){} } }).observe(empty,{attributes:true,attributeFilter:["hidden"]});
