@@ -441,7 +441,7 @@ footer{display:none!important}
 <div id="appwrap" style="display:contents">
 <header>
   <div class="brandrow">
-    <h1>The Perfect Iced Latte</h1>
+    <h1>Rishita’s Perfect Iced Latte</h1>
   </div>
   <p class="tagline">A world map of cafes that pass one test: <em>is the iced latte worth the trip?</em></p>
 </header>
@@ -1435,6 +1435,18 @@ body.incity #homebtn{display:flex;align-items:center;gap:2px;flex:none;height:48
 #homebtn svg{display:block}
 body.incity .searchrow{display:flex!important;gap:10px;align-items:center}
 body.incity .searchrow .searchbox{flex:1;min-width:0}
+/* Add a spot: a small button at the top right, not a bar over the cards */
+header .brandrow{align-items:center!important;min-height:32px;flex-wrap:nowrap!important}
+header h1{letter-spacing:.1em!important;padding-right:104px}
+#addbtn{position:absolute!important;left:auto!important;bottom:auto!important;right:calc(18px + env(safe-area-inset-right,0px))!important;top:calc(env(safe-area-inset-top,0px) + 14px)!important;
+  width:auto!important;height:32px!important;padding:0 11px 0 7px!important;border-radius:16px!important;font-size:12.5px!important;gap:3px!important;z-index:29!important;
+  box-shadow:0 3px 10px rgba(36,19,38,.16)!important}
+#addbtn svg{width:14px;height:14px}
+body.opening #addbtn{position:fixed!important;top:calc(env(safe-area-inset-top,0px) + 10px)!important;right:calc(14px + env(safe-area-inset-right,0px))!important;height:30px!important;z-index:40!important}
+body.opening #stage #empty{padding-top:calc(env(safe-area-inset-top,0px) + 46px)!important}
+@media (max-width:374px){header h1{letter-spacing:.04em!important}}
+#saucer .pick{margin-top:calc(env(safe-area-inset-top,0px) + 78px)}
+#saucer.short .pick{margin-top:calc(env(safe-area-inset-top,0px) + 74px)}
 }
 </style>
 <script>
@@ -1485,7 +1497,7 @@ function layout(h){
   var w=stage.clientWidth, cup=Math.round(Math.min(h<700?110:(h>860?150:132),w*.36));
   var pick=root.querySelector(".pick"), pb=pick.offsetTop+pick.offsetHeight;
   var add=document.getElementById("addbtn"), sr=stage.getBoundingClientRect(), ar=add?add.getBoundingClientRect():null;
-  var floor=(ar&&ar.height)?(ar.top-sr.top-16):(h-14);
+  var floor=(ar&&ar.height&&ar.top>sr.top+h/2)?(ar.top-sr.top-16):(h-24);
   var cy=floor-cup/2-8;                     // saucer centre, with Mars sitting above Add a spot
   pick.style.transform="";
   R=Math.max(140, Math.min(320, cy-pb-30));
