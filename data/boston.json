@@ -1,0 +1,313 @@
+{
+ "city": "Boston",
+ "slug": "boston",
+ "country": "USA",
+ "center": [
+  42.3601,
+  -71.0589
+ ],
+ "aliases": [
+  "boston",
+  "wellesley",
+  "cambridge",
+  "brookline",
+  "somerville"
+ ],
+ "cafes": [
+  {
+   "id": "boston-le-petit-four",
+   "name": "Le Petit Four Bakery",
+   "area": "Wellesley Hills",
+   "address": "380 Washington St, Wellesley Hills, MA 02481",
+   "lat": 42.3083,
+   "lng": -71.2781,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "pastry",
+    "viral",
+    "design"
+   ],
+   "why": "A French favourite: creme brulee lattes served with a tiny hammer, Paris-level croissants, 1.5M TikTok fans.",
+   "order": "creme brulee latte + a butter croissant",
+   "insta": "lepetitfourbakery",
+   "reel": "https://www.instagram.com/reel/DNbVmrxu1vV/",
+   "reelBy": "lepetitfourbakery",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Le%20Petit%20Four%20Bakery%20380%20Washington%20St%2C%20Wellesley%20Hills%2C%20MA%2002481",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "boston-reunion",
+   "name": "Reunion",
+   "area": "South Boston",
+   "address": "75 W Broadway, South Boston, MA 02127",
+   "lat": 42.3418,
+   "lng": -71.0557,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "matcha",
+    "espresso",
+    "design"
+   ],
+   "why": "A Southie living room, opened 2025 on the corner of W Broadway: serious coffee and seasonal matcha, no fuss.",
+   "order": "double-shot iced latte or the seasonal iced matcha",
+   "insta": "reunionsouthboston",
+   "reel": "https://www.instagram.com/reel/DcH3-YLuDqh/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Reunion%2075%20W%20Broadway%2C%20South%20Boston%2C%20MA%2002127",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "boston-elephantine",
+   "name": "Elephantine Bakery",
+   "area": "Fort Point",
+   "address": "332 Congress St, Boston, MA 02210",
+   "lat": 42.3511,
+   "lng": -71.0491,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "pastry",
+    "design",
+    "classic"
+   ],
+   "why": "Old-world Euro-Egyptian scratch bakery, landed in Fort Point Sept 2025 — French technique, Mediterranean soul.",
+   "order": "iced latte with honey + whatever just left the oven",
+   "insta": "elephantinebakery",
+   "reel": "https://www.instagram.com/reel/DXM7PY2Dj_m/",
+   "reelBy": "bretclancy",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Elephantine%20Bakery%20332%20Congress%20St%2C%20Boston%2C%20MA%2002210",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "boston-mizu-matcha",
+   "name": "Mizu Matcha",
+   "area": "Back Bay",
+   "address": "217 Newbury St, Boston, MA 02116",
+   "lat": 42.3501,
+   "lng": -71.0814,
+   "rating": null,
+   "match": 92,
+   "tags": [
+    "matcha",
+    "design",
+    "viral"
+   ],
+   "why": "Newbury Street's sleek matcha bar, opened Dec 2025 — ceremonial pours that took over Boston's matcha reels.",
+   "order": "iced matcha latte, lightly sweet",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DXnpAU9jvw1/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Mizu%20Matcha%20217%20Newbury%20St%2C%20Boston%2C%20MA%2002116",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-tatte-beacon-hill",
+   "name": "Tatte Bakery & Cafe",
+   "area": "Beacon Hill",
+   "address": "70 Charles St, Boston, MA 02114",
+   "lat": 42.3579,
+   "lng": -71.0706,
+   "rating": null,
+   "match": 92,
+   "tags": [
+    "pastry",
+    "design",
+    "classic"
+   ],
+   "why": "Marble counters and pastry cases inside the Charles Street Meeting House — Boston's fashion-brand bakery feel.",
+   "order": "double-shot iced latte + the almond croissant",
+   "insta": "tattebakery",
+   "reel": "https://www.instagram.com/reel/DbxLTnnPE8b/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Tatte%20Bakery%20%26%20Cafe%2070%20Charles%20St%2C%20Boston%2C%20MA%2002114",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-george-howell-lyrik",
+   "name": "George Howell Coffee at Lyrik",
+   "area": "Back Bay",
+   "address": "400 Newbury St, Boston, MA 02115",
+   "lat": 42.3475,
+   "lng": -71.0885,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "The legendary roaster's newest bar on the Lyrik plaza (opened Aug 2025) — single-origin espresso done exactly right.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "georgehowellcoffee",
+   "reel": "https://www.instagram.com/reel/De2ELFZOS3r/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=George%20Howell%20Coffee%20at%20Lyrik%20400%20Newbury%20St%2C%20Boston%2C%20MA%2002115",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-ogawa",
+   "name": "Ogawa Coffee",
+   "area": "Downtown Crossing",
+   "address": "10 Milk St, Boston, MA 02108",
+   "lat": 42.3569,
+   "lng": -71.058,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "espresso",
+    "matcha",
+    "design"
+   ],
+   "why": "Kyoto roaster's serene US flagship — championship latte art plus proper matcha and hojicha lattes.",
+   "order": "iced latte or the iced matcha latte",
+   "insta": "ogawacoffeeusa",
+   "reel": "https://www.instagram.com/reel/DWHbRVrkY0m/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ogawa%20Coffee%2010%20Milk%20St%2C%20Boston%2C%20MA%2002108",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-pebbles-studio",
+   "name": "Pebbles Studio",
+   "area": "West Cambridge",
+   "address": "292 Concord Ave, Cambridge, MA 02138",
+   "lat": 42.3836214,
+   "lng": -71.1340258,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "design",
+    "pastry",
+    "espresso",
+    "matcha"
+   ],
+   "why": "Spare midcentury room in West Cambridge (opened Nov 2026): pastries under glass like jewels, Black Fox espresso and matcha. Thu-Sun only.",
+   "order": "iced latte + pistachio cream puff",
+   "insta": "pebbles.studio.co",
+   "reel": "https://www.instagram.com/reel/DfulHQox3ET/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Pebbles%20Studio%20292%20Concord%20Ave%2C%20Cambridge%2C%20MA%2002138",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-gracenote",
+   "name": "Gracenote Coffee",
+   "area": "Leather District",
+   "address": "108 Lincoln St, Boston, MA 02111",
+   "lat": 42.3515,
+   "lng": -71.0581,
+   "rating": null,
+   "match": 86,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Tiny gallery-minimal espresso bar near South Station — some of the most serious shots pulled in Boston.",
+   "order": "double-shot iced latte, skim",
+   "insta": "gracenotecoffee",
+   "reel": "https://www.instagram.com/reel/DWzfXVLBy49/?hl=en",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Gracenote%20Coffee%20108%20Lincoln%20St%2C%20Boston%2C%20MA%2002111",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-bychae",
+   "name": "byChae",
+   "area": "Back Bay / Newbury St",
+   "address": "222 Newbury St (garden level), Boston, MA 02116",
+   "lat": 42.3497578,
+   "lng": -71.0810801,
+   "rating": null,
+   "match": 86,
+   "tags": [
+    "matcha",
+    "viral",
+    "design"
+   ],
+   "why": "Boston's viral pop-up matcha gone permanent on Newbury (Aug 2026): first-harvest ceremonial from Japan, cream-tops, white walls and wood.",
+   "order": "Cream Top matcha latte, iced",
+   "insta": "bychaeofficial",
+   "reel": "https://www.instagram.com/reel/DdG6P3dxE6Y/?hl=en",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=byChae%20222%20Newbury%20St%20%28garden%20level%29%2C%20Boston%2C%20MA%2002116",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-cicada",
+   "name": "Cicada Coffee Bar",
+   "area": "Central Square, Cambridge",
+   "address": "106 Prospect St, Cambridge, MA 02139",
+   "lat": 42.3677,
+   "lng": -71.102,
+   "rating": null,
+   "match": 85,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "Plant-filled Vietnamese coffee bar, two-time Best of Boston — the Sai Gon latte on the patio is a reel staple.",
+   "order": "Sai Gon iced latte",
+   "insta": "cicadacoffeebar",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cicada%20Coffee%20Bar%20106%20Prospect%20St%2C%20Cambridge%2C%20MA%2002139",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-flour-fort-point",
+   "name": "Flour Bakery + Cafe",
+   "area": "Fort Point",
+   "address": "12 Farnsworth St, Boston, MA 02210",
+   "lat": 42.3514,
+   "lng": -71.0488,
+   "rating": null,
+   "match": 84,
+   "tags": [
+    "pastry",
+    "classic"
+   ],
+   "why": "Joanne Chang's original Fort Point bakery — the sticky bun is Boston's definitive gooey cinnamon pastry.",
+   "order": "iced latte + the famous sticky bun",
+   "insta": "flourbakerycafe",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Flour%20Bakery%20%2B%20Cafe%2012%20Farnsworth%20St%2C%20Boston%2C%20MA%2002210",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "boston-life-alive-seaport",
+   "name": "Life Alive Organic Cafe",
+   "area": "Seaport",
+   "address": "200 Seaport Blvd Ste 104, Boston, MA 02210",
+   "lat": 42.35,
+   "lng": -71.0411,
+   "rating": null,
+   "match": 78,
+   "tags": [
+    "wellness"
+   ],
+   "why": "Bright plant-powered cafe newly landed in the Seaport (2026) — smoothies, grain bowls, pure wellness energy.",
+   "order": "matcha latte with honey + a smoothie",
+   "insta": "lifealivecafe",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Life%20Alive%20Organic%20Cafe%20200%20Seaport%20Blvd%20Ste%20104%2C%20Boston%2C%20MA%2002210",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "city": "Newport",
+ "slug": "newport",
+ "country": "USA",
+ "center": [
+  41.4901,
+  -71.3128
+ ],
+ "aliases": [
+  "newport"
+ ],
+ "cafes": [
+  {
+   "id": "newport-nitro-bar",
+   "name": "The Nitro Bar",
+   "area": "Lower Thames",
+   "address": "404 Thames St, Newport, RI 02840",
+   "lat": 41.4824,
+   "lng": -71.3144,
+   "rating": null,
+   "match": 92,
+   "tags": [
+    "viral",
+    "design",
+    "matcha"
+   ],
+   "why": "The cult RI brand's Newport home — nitro cold brew, matcha, and the aesthetic that built the following.",
+   "order": "iced nitro latte or an iced matcha",
+   "insta": "thenitrobar",
+   "reel": "https://www.instagram.com/reel/Db_SQcZh9CP/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=The%20Nitro%20Bar%20404%20Thames%20St%2C%20Newport%2C%20RI%2002840",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "newport-drift-cafe",
+   "name": "Drift Cafe",
+   "area": "Thames Street",
+   "address": "190A Thames St, Newport, RI 02840",
+   "lat": 41.4882,
+   "lng": -71.3149,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "wellness",
+    "espresso",
+    "design"
+   ],
+   "why": "Specialty coffee plus smoothies and bowls steps from the harbor: the coastal wellness cafe, exactly.",
+   "order": "double-shot iced latte with honey + a smoothie bowl",
+   "insta": "_driftcafe",
+   "reel": "https://www.instagram.com/reel/Dca6NEbPZZc/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Drift%20Cafe%20190A%20Thames%20St%2C%20Newport%2C%20RI%2002840",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "newport-kaffeology",
+   "name": "Kaffeology",
+   "area": "Lower Thames",
+   "address": "359 Thames St, Newport, RI 02840",
+   "lat": 41.4836,
+   "lng": -71.3147,
+   "rating": null,
+   "match": 85,
+   "tags": [
+    "design",
+    "viral",
+    "pastry"
+   ],
+   "why": "Thames Street flagship cafe, morning espresso through dinner — a fixture of Newport coffee-crawl reels.",
+   "order": "double-shot iced latte, regular milk",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DOB5MlwDv3V/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kaffeology%20359%20Thames%20St%2C%20Newport%2C%20RI%2002840",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "newport-cru-cafe",
+   "name": "CRU Cafe",
+   "area": "Bellevue Avenue",
+   "address": "1 Casino Terrace, Newport, RI 02840",
+   "lat": 41.4821,
+   "lng": -71.3078,
+   "rating": null,
+   "match": 84,
+   "tags": [
+    "design",
+    "classic"
+   ],
+   "why": "Polished cafe tucked behind the Audrain Auto Museum — mansion-district chic for coffee and lunch.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DIRYgfAu_94/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=CRU%20Cafe%201%20Casino%20Terrace%2C%20Newport%2C%20RI%2002840",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "newport-coffee-grinder",
+   "name": "The Coffee Grinder",
+   "area": "Perry Mill / Harborfront",
+   "address": "337 Thames St (Perry Mill), Newport, RI 02840",
+   "lat": 41.4846,
+   "lng": -71.3151,
+   "rating": null,
+   "match": 78,
+   "tags": [
+    "classic",
+    "espresso"
+   ],
+   "why": "Newport's iconic harborside espresso bar, 25+ years strong, now in the historic Perry Mill by the water.",
+   "order": "iced latte on the waterfront patio",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/Dc7TvqPhEyO/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=The%20Coffee%20Grinder%20337%20Thames%20St%20%28Perry%20Mill%29%2C%20Newport%2C%20RI%2002840",
+   "anchor": false,
+   "price": "$"
+  },
+  {
+   "id": "newport-empire-tea-coffee",
+   "name": "Empire Tea & Coffee",
+   "area": "Broadway",
+   "address": "22 Broadway, Newport, RI 02840",
+   "lat": 41.4909,
+   "lng": -71.3128,
+   "rating": null,
+   "match": 76,
+   "tags": [
+    "classic"
+   ],
+   "why": "Broadway roaster and tea room — Rhode Island's biggest coffeehouse, broad loose-leaf menu, local hum.",
+   "order": "iced latte or a loose-leaf iced tea",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DK7Y_YAMiD_/",
+   "reelBy": "empireteaandcoffee",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Empire%20Tea%20%26%20Coffee%2022%20Broadway%2C%20Newport%2C%20RI%2002840",
+   "anchor": false,
+   "price": "$"
+  }
+ ]
+}

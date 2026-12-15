@@ -1,0 +1,264 @@
+{
+ "city": "Istanbul",
+ "slug": "istanbul",
+ "country": "Türkiye",
+ "center": [
+  41.0082,
+  28.9784
+ ],
+ "aliases": [
+  "istanbul",
+  "karakoy",
+  "kadikoy",
+  "nisantasi",
+  "bebek"
+ ],
+ "cafes": [
+  {
+   "id": "istanbul-arabica",
+   "name": "% Arabica",
+   "area": "Suadiye, Bağdat Caddesi",
+   "address": "Bağdat Cd. No:387, Suadiye, Kadıköy, Istanbul",
+   "lat": 40.9623354,
+   "lng": 29.0771974,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Turkey debut on Bağdat Caddesi since Aug 2024: the white Kyoto counter and Slayer shots, an easy stroll through Suadiye's shopping mile.",
+   "order": "double-shot iced latte",
+   "insta": "arabica.global",
+   "reel": "https://www.instagram.com/reel/DBy8f10MUPP/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=%25%20Arabica%20Ba%C4%9Fdat%20Caddesi%20No%3A387%20Suadiye%20Kad%C4%B1k%C3%B6y%20Istanbul",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-petra",
+   "name": "Petra Roasting Co.",
+   "area": "Gayrettepe",
+   "address": "Gayrettepe, Hoşsohbet Sk. Selenium Residence Mağaza 1, 34349 Beşiktaş/İstanbul",
+   "lat": 41.0622,
+   "lng": 29.0095,
+   "rating": 4.1,
+   "match": 95,
+   "tags": [
+    "design",
+    "espresso",
+    "pastry"
+   ],
+   "why": "Istanbul's design-world roaster: concrete, steel and warm wood, in-house bakery, and espresso precise enough for a proper double shot.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DerPxgAozvM/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Petra%20Roasting%20Co.%20Ho%C5%9Fsohbet%20Sk.%20Selenium%20Residence%2C%20Gayrettepe%2C%20Be%C5%9Fikta%C5%9F%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-moc",
+   "name": "MOC Istanbul",
+   "area": "Nişantaşı",
+   "address": "Teşvikiye, Şakayık Sok. No: 4/A, 34365 Şişli/İstanbul",
+   "lat": 41.0493,
+   "lng": 28.996,
+   "rating": 4.2,
+   "match": 92,
+   "tags": [
+    "espresso",
+    "design",
+    "wellness"
+   ],
+   "why": "Nişantaşı's polished pioneer roaster: marble-cool rooms, health-leaning plates, and a milk-perfect iced latte for a shopping day.",
+   "order": "double-shot iced latte, skim milk",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DPevVP3iOV0/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=MOC%20Ni%C5%9Fanta%C5%9F%C4%B1%20%C5%9Eakay%C4%B1k%20Sok.%204/A%2C%20Te%C5%9Fvikiye%2C%20%C5%9Ei%C5%9Fli%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-norm",
+   "name": "Norm Coffee",
+   "area": "Cihangir",
+   "address": "Cihangir, Güneşli Sok. 39/A, 34433 Beyoğlu/İstanbul",
+   "lat": 41.032,
+   "lng": 28.9853,
+   "rating": 4.3,
+   "match": 91,
+   "tags": [
+    "design",
+    "espresso",
+    "pastry"
+   ],
+   "why": "Tiny Scandinavian-minimal corner with La Cabra energy: pale wood, careful shots and fresh bakes on Cihangir's quietest street.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "https://www.instagram.com/normcoffee",
+   "reel": "https://www.instagram.com/p/9VVUlprit7/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Norm%20Coffee%20G%C3%BCne%C5%9Fli%20Sok.%2039/A%2C%20Cihangir%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-kronotrop",
+   "name": "Kronotrop",
+   "area": "Karaköy",
+   "address": "Kemankeş Karamustafa Paşa, Karaali Kaptan Sk. No:4, Karaköy, 34425 Beyoğlu/İstanbul",
+   "lat": 41.0253,
+   "lng": 28.979,
+   "rating": 3.9,
+   "match": 90,
+   "tags": [
+    "espresso",
+    "classic"
+   ],
+   "why": "The cult Karaköy roaster since 2013: barista-championship beans and a no-fuss bar steps from the Galataport waterfront.",
+   "order": "double-shot iced latte, regular milk",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DYFrJmaOUNB/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kronotrop%20Karak%C3%B6y%20Karaali%20Kaptan%20Sk.%20No%3A4%2C%20Karak%C3%B6y%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-coffee-department",
+   "name": "Coffee Department",
+   "area": "Balat",
+   "address": "Ayvansaray, Kürkçü Çeşmesi Sk. No:5, 34087 Fatih/İstanbul",
+   "lat": 41.0329,
+   "lng": 28.9458,
+   "rating": 4.7,
+   "match": 89,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Industrial-minimal roastery hidden in Balat's lanes: raw concrete, roasting drums and some of the city's most serious espresso.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/C2W-gzgrPiB/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Coffee%20Department%20K%C3%BCrk%C3%A7%C3%BC%20%C3%87e%C5%9Fmesi%20Sk.%20No%3A5%2C%20Balat%2C%20Fatih%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-cup-of-joy",
+   "name": "Cup of Joy",
+   "area": "Bebek",
+   "address": "Cevdetpaşa Cd. Yasemin Pasajı D:53/5, Bebek, 34342 Beşiktaş/İstanbul",
+   "lat": 41.0777,
+   "lng": 29.0436,
+   "rating": 4.3,
+   "match": 88,
+   "tags": [
+    "wellness",
+    "espresso",
+    "matcha"
+   ],
+   "why": "Bebek's Pura Vida: wellness lattes, matcha and clean specialty shots to carry along the Bosphorus waterfront.",
+   "order": "double-shot iced latte, honey",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DO-SEvhDF3b/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cup%20of%20Joy%20Bebek%20Cevdetpa%C5%9Fa%20Cd.%2053%2C%20Bebek%2C%20Be%C5%9Fikta%C5%9F%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-story-coffee",
+   "name": "Story Coffee",
+   "area": "Moda, Kadıköy",
+   "address": "Caferağa, Dalga Sk. No:22, 34710 Kadıköy/İstanbul",
+   "lat": 40.985,
+   "lng": 29.0255,
+   "rating": 4.3,
+   "match": 84,
+   "tags": [
+    "espresso",
+    "classic"
+   ],
+   "why": "Moda's neighborhood roaster on a leafy corner: house-roasted single origins and an easy Kadıköy-side stop before the seafront.",
+   "order": "double-shot iced latte, regular milk",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Story%20Coffee%20Dalga%20Sk.%20No%3A22%2C%20Moda%2C%20Kad%C4%B1k%C3%B6y%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-kyo-matcha",
+   "name": "Kyo Matcha",
+   "area": "Nişantaşı",
+   "address": "Halaskargazi Cd. No:38, 34371 Şişli/İstanbul",
+   "lat": 41.0515,
+   "lng": 28.9878,
+   "rating": 4.3,
+   "match": 83,
+   "tags": [
+    "matcha",
+    "design"
+   ],
+   "why": "Istanbul's reel-famous matcha bar, opened late 2024: Shizuoka-grade matcha whisked Jade-style in a sleek Japanese room.",
+   "order": "iced matcha latte, unsweetened",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kyo%20Matcha%20Halaskargazi%20Cd.%2038%2C%20Ni%C5%9Fanta%C5%9F%C4%B1%2C%20%C5%9Ei%C5%9Fli%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-grandma",
+   "name": "Grandma Artisan Bakery",
+   "area": "Nişantaşı",
+   "address": "Teşvikiye, Ahmet Fetgeri Sok. No:38, 34365 Şişli/İstanbul",
+   "lat": 41.0492,
+   "lng": 28.995,
+   "rating": 4.0,
+   "match": 81,
+   "tags": [
+    "pastry",
+    "classic"
+   ],
+   "why": "Rustic-chic Nişantaşı bakery in the Natif mold: lauded croissants, scratch bakes and a leisurely Teşvikiye breakfast crowd.",
+   "order": "iced latte + almond croissant",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Grandma%20Ahmet%20Fetgeri%20Sok.%2038%2C%20Te%C5%9Fvikiye%2C%20%C5%9Ei%C5%9Fli%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "istanbul-baylan",
+   "name": "Baylan Pastanesi",
+   "area": "Kadıköy",
+   "address": "Caferağa, Muvakkıthane Cd. No:9A, 34710 Kadıköy/İstanbul",
+   "lat": 40.9903,
+   "lng": 29.0237,
+   "rating": 4.2,
+   "match": 78,
+   "tags": [
+    "pastry",
+    "classic"
+   ],
+   "why": "Old-world patisserie polish since 1923, Elephantine-style: marble counters, the famous Kup Griye and Kadıköy market charm.",
+   "order": "iced latte + kup griye",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Baylan%20Muvakk%C4%B1thane%20Cd.%209A%2C%20Kad%C4%B1k%C3%B6y%2C%20%C4%B0stanbul",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

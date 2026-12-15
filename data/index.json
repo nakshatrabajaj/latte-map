@@ -1,0 +1,306 @@
+{
+ "cities": [
+  {
+   "slug": "madrid",
+   "city": "Madrid",
+   "country": "Spain",
+   "center": [
+    40.4168,
+    -3.7038
+   ],
+   "aliases": [
+    "madrid"
+   ],
+   "count": 15
+  },
+  {
+   "slug": "boston",
+   "city": "Boston",
+   "country": "USA",
+   "center": [
+    42.3601,
+    -71.0589
+   ],
+   "aliases": [
+    "boston",
+    "brookline",
+    "cambridge",
+    "somerville",
+    "wellesley"
+   ],
+   "count": 13
+  },
+  {
+   "slug": "new-york",
+   "city": "New York",
+   "country": "USA",
+   "center": [
+    40.7359,
+    -73.9911
+   ],
+   "aliases": [
+    "brooklyn",
+    "manhattan",
+    "new york",
+    "new york city",
+    "nyc"
+   ],
+   "count": 15
+  },
+  {
+   "slug": "providence",
+   "city": "Providence",
+   "country": "USA",
+   "center": [
+    41.824,
+    -71.4128
+   ],
+   "aliases": [
+    "providence",
+    "rhode island"
+   ],
+   "count": 8
+  },
+  {
+   "slug": "newport",
+   "city": "Newport",
+   "country": "USA",
+   "center": [
+    41.4901,
+    -71.3128
+   ],
+   "aliases": [
+    "newport"
+   ],
+   "count": 6
+  },
+  {
+   "slug": "london",
+   "city": "London",
+   "country": "UK",
+   "center": [
+    51.5074,
+    -0.1278
+   ],
+   "aliases": [
+    "london",
+    "shoreditch",
+    "soho"
+   ],
+   "count": 13
+  },
+  {
+   "slug": "paris",
+   "city": "Paris",
+   "country": "France",
+   "center": [
+    48.8566,
+    2.3522
+   ],
+   "aliases": [
+    "le marais",
+    "paris",
+    "pigalle"
+   ],
+   "count": 13
+  },
+  {
+   "slug": "milan",
+   "city": "Milan",
+   "country": "Italy",
+   "center": [
+    45.4642,
+    9.19
+   ],
+   "aliases": [
+    "brera",
+    "milan",
+    "milano"
+   ],
+   "count": 10
+  },
+  {
+   "slug": "amsterdam",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "center": [
+    52.3676,
+    4.9041
+   ],
+   "aliases": [
+    "amsterdam",
+    "de pijp",
+    "jordaan"
+   ],
+   "count": 10
+  },
+  {
+   "slug": "istanbul",
+   "city": "Istanbul",
+   "country": "Türkiye",
+   "center": [
+    41.0082,
+    28.9784
+   ],
+   "aliases": [
+    "bebek",
+    "istanbul",
+    "kadikoy",
+    "karakoy",
+    "nisantasi"
+   ],
+   "count": 11
+  },
+  {
+   "slug": "dubai",
+   "city": "Dubai",
+   "country": "UAE",
+   "center": [
+    25.2048,
+    55.2708
+   ],
+   "aliases": [
+    "al quoz",
+    "city walk",
+    "difc",
+    "downtown",
+    "dubai",
+    "jumeirah"
+   ],
+   "count": 11
+  },
+  {
+   "slug": "abu-dhabi",
+   "city": "Abu Dhabi",
+   "country": "UAE",
+   "center": [
+    24.4539,
+    54.3773
+   ],
+   "aliases": [
+    "abu dhabi",
+    "al bateen",
+    "al maryah",
+    "al zeina",
+    "saadiyat"
+   ],
+   "count": 8
+  },
+  {
+   "slug": "mumbai",
+   "city": "Mumbai",
+   "country": "India",
+   "center": [
+    19.076,
+    72.8777
+   ],
+   "aliases": [
+    "bandra",
+    "bombay",
+    "mumbai"
+   ],
+   "count": 10
+  },
+  {
+   "slug": "delhi-ncr",
+   "city": "Delhi NCR",
+   "country": "India",
+   "center": [
+    28.6139,
+    77.209
+   ],
+   "aliases": [
+    "delhi",
+    "delhi ncr",
+    "gurgaon",
+    "gurugram",
+    "new delhi",
+    "noida"
+   ],
+   "count": 10
+  },
+  {
+   "slug": "bangalore",
+   "city": "Bangalore",
+   "country": "India",
+   "center": [
+    12.9716,
+    77.5946
+   ],
+   "aliases": [
+    "bangalore",
+    "bengaluru",
+    "indiranagar",
+    "koramangala"
+   ],
+   "count": 11
+  },
+  {
+   "slug": "hyderabad",
+   "city": "Hyderabad",
+   "country": "India",
+   "center": [
+    17.385,
+    78.4867
+   ],
+   "aliases": [
+    "banjara hills",
+    "gachibowli",
+    "hyderabad",
+    "jubilee hills"
+   ],
+   "count": 10
+  },
+  {
+   "slug": "singapore",
+   "city": "Singapore",
+   "country": "Singapore",
+   "center": [
+    1.3521,
+    103.8198
+   ],
+   "aliases": [
+    "joo chiat",
+    "orchard",
+    "singapore",
+    "tiong bahru"
+   ],
+   "count": 11
+  },
+  {
+   "slug": "bangkok",
+   "city": "Bangkok",
+   "country": "Thailand",
+   "center": [
+    13.7563,
+    100.5018
+   ],
+   "aliases": [
+    "ari",
+    "bangkok",
+    "bkk",
+    "sukhumvit",
+    "thonglor"
+   ],
+   "count": 10
+  },
+  {
+   "slug": "hong-kong",
+   "city": "Hong Kong",
+   "country": "Hong Kong",
+   "center": [
+    22.2819,
+    114.1577
+   ],
+   "aliases": [
+    "central",
+    "hk",
+    "hong kong",
+    "kowloon",
+    "sheung wan"
+   ],
+   "count": 10
+  }
+ ],
+ "total": 205
+}

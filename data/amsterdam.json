@@ -1,0 +1,241 @@
+{
+ "city": "Amsterdam",
+ "slug": "amsterdam",
+ "country": "Netherlands",
+ "center": [
+  52.3676,
+  4.9041
+ ],
+ "aliases": [
+  "amsterdam",
+  "jordaan",
+  "de pijp"
+ ],
+ "cafes": [
+  {
+   "id": "amsterdam-scandinavian-embassy",
+   "name": "Scandinavian Embassy",
+   "area": "De Pijp",
+   "address": "Sarphatipark 34, 1072 PB Amsterdam",
+   "lat": 52.3535,
+   "lng": 4.8942,
+   "rating": 4.3,
+   "match": 93,
+   "tags": [
+    "pastry",
+    "espresso",
+    "design",
+    "classic"
+   ],
+   "why": "Nordic third-wave stalwart by Sarphatipark: top Scandi roasters, blond-wood calm and the city's benchmark cardamom buns.",
+   "order": "double-shot iced latte + kanelbulle",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DDXWnf7iiM0/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Scandinavian+Embassy+Sarphatipark+34+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "amsterdam-toki",
+   "name": "Toki",
+   "area": "Jordaan / Haarlemmerbuurt",
+   "address": "Binnen Dommersstraat 15, 1013 HK Amsterdam",
+   "lat": 52.3829,
+   "lng": 4.8855,
+   "rating": 4.5,
+   "match": 92,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Corner-lit minimalism with an industrial edge: exacting espresso and milk drinks that go iced without fuss. ACID Madrid energy.",
+   "order": "double-shot iced latte, skim",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/Ded0uGZAfYQ/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Toki+Binnen+Dommersstraat+15+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "amsterdam-friedhats-fuku",
+   "name": "Friedhats Café FUKU",
+   "area": "Bos en Lommer",
+   "address": "Bos en Lommerweg 136 HS, 1055 ED Amsterdam",
+   "lat": 52.3813,
+   "lng": 4.8552,
+   "rating": 4.8,
+   "match": 89,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Cult roaster's stripped-back tasting bar, the best-rated espresso in the city. Worth every minute of the Bos en Lommer detour.",
+   "order": "double-shot iced latte on house roast",
+   "insta": "https://www.instagram.com/friedhats",
+   "reel": "https://www.instagram.com/reel/DXRW3_FowvQ/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Friedhats+FUKU+Bos+en+Lommerweg+136+Amsterdam",
+   "anchor": false,
+   "price": "$"
+  },
+  {
+   "id": "amsterdam-bunbun",
+   "name": "BunBun",
+   "area": "Jordaan / Prinsengracht",
+   "address": "Prinsengracht 16, 1015 DV Amsterdam",
+   "lat": 52.3788,
+   "lng": 4.8865,
+   "rating": 4.6,
+   "match": 88,
+   "tags": [
+    "pastry",
+    "viral",
+    "espresso"
+   ],
+   "why": "One-thing-done-right bakery: pillowy hand-rolled cinnamon buns in creative glazes, plus a proper espresso counter.",
+   "order": "double-shot iced latte + classic bun",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DW1f1JHiOE8/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=BunBun+Prinsengracht+16+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "amsterdam-matcha-mafia",
+   "name": "Matcha Mafia",
+   "area": "De Pijp",
+   "address": "Saenredamstraat 26H, 1072 CH Amsterdam",
+   "lat": 52.3556,
+   "lng": 4.8887,
+   "rating": 4.5,
+   "match": 88,
+   "tags": [
+    "matcha",
+    "wellness",
+    "viral"
+   ],
+   "why": "Sleek De Pijp matcha bar whisking Uji ceremonial grade into eight latte styles, hot or iced. Pure Jade-Madrid energy.",
+   "order": "iced ceremonial matcha latte, oat",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Matcha+Mafia+Saenredamstraat+26H+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "amsterdam-cloud-gallery",
+   "name": "Cloud Gallery",
+   "area": "Jordaan / Prinsengracht",
+   "address": "Prinsengracht 276, 1016 HJ Amsterdam",
+   "lat": 52.3709,
+   "lng": 4.8824,
+   "rating": 4.6,
+   "match": 87,
+   "tags": [
+    "matcha",
+    "design",
+    "wellness"
+   ],
+   "why": "Canal-side gallery-cafe hybrid: rotating art, ceremonial matcha and curated coffee. Gallery-minimal VNT Madrid mood, Amsterdam edition.",
+   "order": "iced ceremonial matcha",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cloud+Gallery+Prinsengracht+276+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "amsterdam-lot61",
+   "name": "Lot Sixty One Coffee Roasters",
+   "area": "Oud-West",
+   "address": "Kinkerstraat 112, 1053 ED Amsterdam",
+   "lat": 52.3668,
+   "lng": 4.8703,
+   "rating": 4.6,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Basement-roasting pioneer on Kinkerstraat: raw timber, subway tile and punchy house espresso that holds up beautifully over ice.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DdwmX6KogiE/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Lot+Sixty+One+Kinkerstraat+112+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "amsterdam-petit-gateau",
+   "name": "Petit Gâteau",
+   "area": "Haarlemmerbuurt",
+   "address": "Haarlemmerstraat 80, 1013 EV Amsterdam",
+   "lat": 52.3805,
+   "lng": 4.8916,
+   "rating": 4.6,
+   "match": 84,
+   "tags": [
+    "pastry"
+   ],
+   "why": "Haarlemmerstraat patisserie lined with jewel-box French tarts, a Natif or Le Petit Four craving in miniature form.",
+   "order": "iced latte + lemon meringue tartelette",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DNf6LAgC9Io/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Petit+Gateau+Haarlemmerstraat+80+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "amsterdam-coffee-coconuts",
+   "name": "Coffee & Coconuts",
+   "area": "De Pijp",
+   "address": "Ceintuurbaan 282, 1072 GK Amsterdam",
+   "lat": 52.3526,
+   "lng": 4.8914,
+   "rating": 4.3,
+   "match": 81,
+   "tags": [
+    "design",
+    "wellness"
+   ],
+   "why": "Three floors of a 1920s cinema turned airy, coconut-scented hangout: a design and wellness hit, coffee solid rather than sacred.",
+   "order": "iced latte, coconut milk",
+   "insta": null,
+   "reel": "https://www.instagram.com/p/CZNoNdSrCBv/",
+   "reelBy": "th3rdwave",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Coffee+and+Coconuts+Ceintuurbaan+282+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "amsterdam-pluk",
+   "name": "Pluk",
+   "area": "Negen Straatjes",
+   "address": "Berenstraat 19, 1016 GG Amsterdam",
+   "lat": 52.3703,
+   "lng": 4.8835,
+   "rating": 3.5,
+   "match": 76,
+   "tags": [
+    "viral",
+    "pastry",
+    "wellness"
+   ],
+   "why": "Pastel Nine Streets concept-store cafe: cakes, smoothie bowls, matcha and relentless Instagram charm, more polish than coffee program.",
+   "order": "iced matcha latte + carrot cake",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DQJgJVjiCG4/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Pluk+Berenstraat+19+Amsterdam",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

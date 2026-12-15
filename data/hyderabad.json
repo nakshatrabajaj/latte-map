@@ -1,0 +1,248 @@
+{
+ "city": "Hyderabad",
+ "slug": "hyderabad",
+ "country": "India",
+ "center": [
+  17.385,
+  78.4867
+ ],
+ "aliases": [
+  "hyderabad",
+  "jubilee hills",
+  "banjara hills",
+  "gachibowli"
+ ],
+ "cafes": [
+  {
+   "id": "hyderabad-roastery-coffee-house",
+   "name": "Roastery Coffee House",
+   "area": "Banjara Hills",
+   "address": "House 418, 8-2-287/12, Road No. 14, BNR Colony, Banjara Hills, Hyderabad",
+   "lat": 17.423363,
+   "lng": 78.431542,
+   "rating": null,
+   "match": 95,
+   "tags": [
+    "espresso",
+    "design",
+    "classic"
+   ],
+   "why": "The bungalow that taught Hyderabad specialty coffee: single-estate espresso, garden light and old-world calm since 2017.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DQWIk2fk_hU/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Roastery%20Coffee%20House%2C%20Banjara%20Hills%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hyderabad-sabha",
+   "name": "SABHĀ Specialty Coffee",
+   "area": "Film Nagar",
+   "address": "381, Road No. 82, Phase III, Film Nagar, Jubilee Hills, Hyderabad 500096",
+   "lat": 17.4141532,
+   "lng": 78.4069368,
+   "rating": 4.5,
+   "match": 93,
+   "tags": [
+    "design",
+    "espresso",
+    "matcha",
+    "viral"
+   ],
+   "why": "NaaV Studio's controlled-contrast room: blue-slat counter, glass-brick terraces, serious brews — ArchDaily's pick, June 2025.",
+   "order": "cold brew Mont Blanc or mango matcha",
+   "insta": "@sabhacoffee",
+   "reel": "https://www.instagram.com/reel/DSDDCMwE0UP/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=SABHA%20Specialty%20Coffee%2C%20Film%20Nagar%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hyderabad-altr-ego",
+   "name": "Altr Ego",
+   "area": "Banjara Hills",
+   "address": "UB House, Plot 27, 8-2-277/27, Road No. 3, Banjara Hills, Hyderabad",
+   "lat": 17.425589,
+   "lng": 78.437479,
+   "rating": null,
+   "match": 92,
+   "tags": [
+    "matcha",
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "Hyderabad's first in-house matcha mill: stone-ground, whisked at a slow bar beside a proper coffee counter — reel bait, done seriously.",
+   "order": "iced matcha latte, fresh-milled",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DRCbrmSgaPo/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Altr%20Ego%2C%20Banjara%20Hills%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hyderabad-true-black",
+   "name": "True Black Speciality Coffee",
+   "area": "Jubilee Hills",
+   "address": "Plot 1069/A, Road No. 45, Nandagiri Hills, Jubilee Hills, Hyderabad 500033",
+   "lat": 17.427897,
+   "lng": 78.40518,
+   "rating": null,
+   "match": 90,
+   "tags": [
+    "espresso",
+    "design",
+    "matcha"
+   ],
+   "why": "Minimalist specialty bar on Road 45: precise espresso, a loved matcha latte, zero clutter. % Arabica instinct, Hyderabad edition.",
+   "order": "double-shot iced latte, skim",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DWqVkcCD2m6/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=True%20Black%20Speciality%20Coffee%2C%20Jubilee%20Hills%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hyderabad-karafa",
+   "name": "KARAFA",
+   "area": "Jubilee Hills",
+   "address": "Plot 1182, Road No. 45, Jubilee Hills, Hyderabad 500033",
+   "lat": 17.4219,
+   "lng": 78.4016,
+   "rating": 4.6,
+   "match": 88,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Soaring ceilings and a central roaster as architecture — single-origin coffee in Jubilee Hills' most dramatic room.",
+   "order": "double-shot iced latte, single-origin",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DZSfyDwCZcp/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=KARAFA%2C%20Jubilee%20Hills%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "hyderabad-concu",
+   "name": "Conçu",
+   "area": "Jubilee Hills",
+   "address": "Plot 738, Road No. 37, CBI Colony, Jubilee Hills, Hyderabad 500033",
+   "lat": 17.43668,
+   "lng": 78.399566,
+   "rating": 4.5,
+   "match": 87,
+   "tags": [
+    "pastry",
+    "classic",
+    "design"
+   ],
+   "why": "European-charm patisserie: choux, tres leches and glossy entremets, Hyderabad's closest thing to a Natif tart ritual.",
+   "order": "iced latte + choux pastry",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DT8e0qIEuLA/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Concu%2C%20Jubilee%20Hills%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "hyderabad-subko-district-150",
+   "name": "Subko at District 150",
+   "area": "Knowledge City, Madhapur",
+   "address": "District 150, 4th Floor, Elixir Tower (Gate 6), Knowledge City Rd, Madhapur, Hyderabad 500032",
+   "lat": 17.43353,
+   "lng": 78.382432,
+   "rating": 4.6,
+   "match": 86,
+   "tags": [
+    "espresso",
+    "design",
+    "pastry",
+    "viral"
+   ],
+   "why": "Subko's Hyderabad debut: roast bar, bean-to-bar cacao counter and bakehouse across a sprawling, design-led floor.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DRUohWuiA28/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Subko%20at%20District%20150%2C%20Knowledge%20City%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "hyderabad-katha",
+   "name": "Katha Coffee & Bakehouse",
+   "area": "Banjara Hills",
+   "address": "8-2-351, Road No. 3, Green Valley, Banjara Hills, Hyderabad",
+   "lat": 17.426575,
+   "lng": 78.445577,
+   "rating": null,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "pastry",
+    "design"
+   ],
+   "why": "Artsy specialty roast bar with an in-house bakehouse and vinyl corner — Korean cream-cheese buns worth the detour.",
+   "order": "double-shot iced latte + cream-cheese bun",
+   "insta": "@katha.india",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Katha%20Coffee%20and%20Bakehouse%2C%20Banjara%20Hills%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hyderabad-lasthouse",
+   "name": "LastHouse: By The Lake",
+   "area": "Madhapur (Durgam Cheruvu)",
+   "address": "Plot 42, Amar Co-operative Society, Doctor's Colony, Durgam Cheruvu Rd, Madhapur, Hyderabad 500033",
+   "lat": 17.434916,
+   "lng": 78.39184,
+   "rating": 4.3,
+   "match": 82,
+   "tags": [
+    "design",
+    "classic",
+    "viral"
+   ],
+   "why": "Chic double-storey house above Durgam Cheruvu pouring proud robusta — golden-hour lake views the reels can't resist.",
+   "order": "double-shot iced latte, robusta blend",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DU5lGIxE2Ga/",
+   "reelBy": "_thefoodienextdoor_",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=LastHouse%20By%20The%20Lake%2C%20Durgam%20Cheruvu%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hyderabad-grano",
+   "name": "Grano Coffee Affairs",
+   "area": "Jubilee Hills",
+   "address": "Plot 1, Road No. 63A, Jubilee Hills, Hyderabad 500033",
+   "lat": 17.427362,
+   "lng": 78.413766,
+   "rating": null,
+   "match": 79,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Wood, glass and greenery around a specialty counter — a light-filled Jubilee Hills room for slow iced-latte mornings.",
+   "order": "double-shot iced latte, maple",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/Dc6dNQTSsdk/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Grano%20Coffee%20Affairs%2C%20Jubilee%20Hills%2C%20Hyderabad",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "city": "Bangalore",
+ "slug": "bangalore",
+ "country": "India",
+ "center": [
+  12.9716,
+  77.5946
+ ],
+ "aliases": [
+  "bangalore",
+  "bengaluru",
+  "indiranagar",
+  "koramangala"
+ ],
+ "cafes": [
+  {
+   "id": "bangalore-ajji-house-subko",
+   "name": "Ajji House by Subko",
+   "area": "Shanti Nagar",
+   "address": "Plot No. 105, Kengal Hanumanthaiah Road (Double Road), Raja Ram Mohanroy Extension, Shanti Nagar, Bengaluru",
+   "lat": 12.955961,
+   "lng": 77.61432,
+   "rating": 4.4,
+   "match": 96,
+   "tags": [
+    "design",
+    "espresso",
+    "pastry",
+    "viral"
+   ],
+   "why": "Subko's flagship in a restored 70-year-old bungalow: heritage-minimal rooms, house-roasted espresso and a serious bakehouse counter.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DSCs5Tzkydx/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ajji%20House%20by%20Subko%2C%20Shanti%20Nagar%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "bangalore-araku-coffee",
+   "name": "ARAKU Coffee",
+   "area": "Indiranagar",
+   "address": "968, 12th Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru 560008",
+   "lat": 12.969946,
+   "lng": 77.639173,
+   "rating": 4.1,
+   "match": 93,
+   "tags": [
+    "design",
+    "espresso",
+    "pastry"
+   ],
+   "why": "Gallery-white flagship with India's first Modbar: terroir-driven Araku Valley roasts and plated patisserie — pure VNT-in-Madrid energy.",
+   "order": "double-shot iced latte, single-origin",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DY0DGpcTxL9/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=ARAKU%20Coffee%2C%20Indiranagar%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "bangalore-sakura-matcha-bar",
+   "name": "Sakura Matcha Bar",
+   "area": "Victoria Layout",
+   "address": "33/12, 1st Cross Road, Victoria Road, Xavier Layout, Victoria Layout, Bengaluru 560047",
+   "lat": 12.966469,
+   "lng": 77.612681,
+   "rating": null,
+   "match": 90,
+   "tags": [
+    "matcha",
+    "design",
+    "viral"
+   ],
+   "why": "Bengaluru's OG micro matcha bar: ceremonial Kagoshima matcha whisked to order in a tiny, much-reeled space, a Jade Madrid fix.",
+   "order": "iced matcha latte, lightly sweetened",
+   "insta": "@sakuramatchabar",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Sakura%20Matcha%20Bar%2C%20Victoria%20Layout%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bangalore-lavonne",
+   "name": "Lavonne Café",
+   "area": "St. Marks Road",
+   "address": "Samrah Plaza, 4/2, Ground Floor, St. Marks Road, Ashok Nagar, Bengaluru 560001",
+   "lat": 12.969418,
+   "lng": 77.600318,
+   "rating": 4.4,
+   "match": 88,
+   "tags": [
+    "pastry",
+    "classic",
+    "viral"
+   ],
+   "why": "From India's top pastry academy: croissants, entremets and tarts of real French pedigree in a cosy city-centre cafe.",
+   "order": "iced latte + almond croissant",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Lavonne%20Cafe%2C%20St%20Marks%20Road%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bangalore-ela-matcha",
+   "name": "Ela Matcha",
+   "area": "Indiranagar",
+   "address": "Above Freedom Tree, 575, 9th A Main Rd, 1st Stage, Indiranagar, Bengaluru 560038",
+   "lat": 12.9778838,
+   "lng": 77.6419526,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "matcha",
+    "design",
+    "wellness",
+    "viral"
+   ],
+   "why": "Rachel David's South Asian matcha bar above Freedom Tree: Shizuoka ceremonial grades whisked into Kerala vanilla and chai pours.",
+   "order": "Kerala vanilla iced matcha latte",
+   "insta": "@ela.matcha",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ela%20Matcha%2C%20Indiranagar%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bangalore-turtle-matcha",
+   "name": "Turtle Matcha",
+   "area": "Indiranagar",
+   "address": "1329, Ground Floor, 13th Cross Road, HAL 2nd Stage, Indiranagar, Bengaluru",
+   "lat": 12.97576,
+   "lng": 77.635747,
+   "rating": null,
+   "match": 86,
+   "tags": [
+    "matcha",
+    "design",
+    "viral"
+   ],
+   "why": "Indiranagar's new Japanese-run matcha room, whisking Shizuoka-imported grades — the city's most serious new green pour.",
+   "order": "iced matcha latte, unsweetened",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Turtle%20Matcha%2C%20Indiranagar%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bangalore-kind-roastery",
+   "name": "The Kind Roastery and Brew Room",
+   "area": "JP Nagar",
+   "address": "1316/F, 18 B Main Rd, Marenahalli, JP Nagar 2nd Phase, Bengaluru 560078",
+   "lat": 12.91057,
+   "lng": 77.58959,
+   "rating": 4.4,
+   "match": 85,
+   "tags": [
+    "design",
+    "espresso",
+    "pastry"
+   ],
+   "why": "Japandi-calm brew room with a sandstone-clad bar, in-house roastery and dainty bakes — earthy minimalism done properly.",
+   "order": "double-shot iced latte, honey",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=The%20Kind%20Roastery%20and%20Brew%20Room%2C%20JP%20Nagar%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bangalore-blue-tokai",
+   "name": "Blue Tokai Coffee Roasters",
+   "area": "Indiranagar (Domlur)",
+   "address": "Indiranagar Double Road, Domlur 2nd Stage, Bengaluru 560071",
+   "lat": 12.9672955,
+   "lng": 77.6367143,
+   "rating": null,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "design",
+    "pastry"
+   ],
+   "why": "India's defining specialty roaster: single-estate espresso and roastery polish at the airy Indiranagar Double Road cafe.",
+   "order": "double-shot iced latte, single-estate",
+   "insta": "@bluetokaicoffee",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Blue%20Tokai%20Coffee%20Roasters%2C%20Indiranagar%20Double%20Road%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bangalore-nerlu",
+   "name": "Nerlu Cafe",
+   "area": "Gandhi Nagar (Crescent Road)",
+   "address": "30, Ground Floor, Crescent Rd, Madhava Nagar, Gandhi Nagar, Bengaluru 560001",
+   "lat": 12.9661,
+   "lng": 77.5932,
+   "rating": 4.5,
+   "match": 84,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Design-studio-built coffee room pouring 200+ independent Indian roasters — Homegrown's pick for cafes setting the bar.",
+   "order": "double-shot iced latte, rotating roaster",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Nerlu%20Cafe%2C%20Crescent%20Road%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bangalore-copper-cloves",
+   "name": "Copper + Cloves",
+   "area": "Indiranagar",
+   "address": "549A, 9th A Main Rd, Indiranagar 1st Stage, Bengaluru 560038",
+   "lat": 12.9778518,
+   "lng": 77.6370931,
+   "rating": null,
+   "match": 84,
+   "tags": [
+    "pastry",
+    "wellness",
+    "design"
+   ],
+   "why": "Sarah Edwards' British-style bakery-cafe behind a blue gate: plant-forward plates, proper bakes and yoga-brunch calm.",
+   "order": "iced latte + seasonal bake",
+   "insta": "@copperandcloves",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Copper%20%2B%20Cloves%2C%20Indiranagar%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bangalore-dyu-art-cafe",
+   "name": "Dyu Art Cafe",
+   "area": "Koramangala",
+   "address": "No. 23, KHB Colony, MIG, 1st B Main Rd, Koramangala 8th Block, Bengaluru 560095",
+   "lat": 12.9371896,
+   "lng": 77.6176798,
+   "rating": 4.4,
+   "match": 79,
+   "tags": [
+    "classic",
+    "design",
+    "viral"
+   ],
+   "why": "A Kerala-style heritage house of dark teak and courtyard light: filter coffee, honey cake and slow, art-hung afternoons.",
+   "order": "iced latte or filter coffee + honey cake",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Dyu%20Art%20Cafe%2C%20Koramangala%2C%20Bengaluru",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

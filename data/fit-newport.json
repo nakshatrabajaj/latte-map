@@ -1,0 +1,71 @@
+{
+ "city": "Newport",
+ "slug": "newport",
+ "classpass": true,
+ "studios": [
+  {
+   "id": "newport-thrive-pilates",
+   "name": "Thrive Pilates",
+   "discipline": "pilates",
+   "area": "Lower Thames",
+   "address": "580 Thames St, Newport, RI 02840",
+   "lat": 41.4786,
+   "lng": -71.3203,
+   "rating": null,
+   "score": 88,
+   "why": "Reformer-centered boutique on lower Thames — book via their app, then walk the harbor with an iced matcha.",
+   "insta": null,
+   "classpass": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Thrive+Pilates+580+Thames+St+Newport+RI",
+   "price": null
+  },
+  {
+   "id": "newport-studio-barre",
+   "name": "Studio Barre Newport",
+   "discipline": "barre",
+   "area": "Newport",
+   "address": "Newport, RI 02840",
+   "lat": 41.4887,
+   "lng": -71.3128,
+   "rating": null,
+   "score": 83,
+   "why": "Newport's dedicated barre boutique — small classes and seaside-town charm minutes from Washington Square.",
+   "insta": null,
+   "classpass": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Studio+Barre+Newport+RI",
+   "price": null
+  },
+  {
+   "id": "newport-pilates-point",
+   "name": "The Pilates Point Studio",
+   "discipline": "pilates",
+   "area": "Middletown",
+   "address": "Middletown, RI 02842",
+   "lat": 41.519,
+   "lng": -71.279,
+   "rating": null,
+   "score": 80,
+   "why": "Aquidneck Island's intimate equipment studio in Middletown — private and small-group reformer work.",
+   "insta": null,
+   "classpass": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=The+Pilates+Point+Studio+Middletown+RI",
+   "price": null
+  },
+  {
+   "id": "newport-innerlight",
+   "name": "Innerlight Center for Yoga & Meditation",
+   "discipline": "yoga",
+   "area": "Middletown",
+   "address": "850 Aquidneck Ave, Middletown, RI 02842",
+   "lat": 41.509,
+   "lng": -71.284,
+   "rating": null,
+   "score": 79,
+   "why": "The island's longtime yoga sanctuary — a calm, light-filled Middletown studio with a deep teacher bench.",
+   "insta": null,
+   "classpass": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Innerlight+Center+for+Yoga+850+Aquidneck+Ave+Middletown+RI",
+   "price": null
+  }
+ ]
+}

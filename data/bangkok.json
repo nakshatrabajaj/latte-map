@@ -1,0 +1,245 @@
+{
+ "city": "Bangkok",
+ "slug": "bangkok",
+ "country": "Thailand",
+ "center": [
+  13.7563,
+  100.5018
+ ],
+ "aliases": [
+  "bangkok",
+  "bkk",
+  "thonglor",
+  "ari",
+  "sukhumvit"
+ ],
+ "cafes": [
+  {
+   "id": "bkk-lacabra",
+   "name": "La Cabra",
+   "area": "Talad Noi",
+   "address": "813 Charoen Krung Road, Talad Noi, Samphanthawong",
+   "lat": 13.7331,
+   "lng": 100.5143,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "design",
+    "espresso",
+    "pastry"
+   ],
+   "why": "La Cabra's Asia flagship in a raw-chic Talad Noi shophouse: bright Nordic espresso, plus a new Silom bakery.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "lacabra",
+   "reel": "https://www.instagram.com/reel/DejUp3QPyB3/",
+   "reelBy": "matsuricoffee",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=La%20Cabra%20813%20Charoen%20Krung%20Talad%20Noi%20Bangkok",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "bkk-arabica",
+   "name": "% Arabica",
+   "area": "ICONSIAM, Khlong San",
+   "address": "1st Floor, ICONSIAM, 299 Charoen Nakhon Road, Khlong San",
+   "lat": 13.7263,
+   "lng": 100.51,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "% Arabica's Thailand flagship: a sculptural award-winning counter at ICONSIAM with Chao Phraya views and that Kyoto-clean latte.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "arabica.global",
+   "reel": "https://www.instagram.com/reel/DcVyk87yNWL/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=%25%20Arabica%20ICONSIAM%20Bangkok",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "bkk-ralphs-coffee",
+   "name": "Ralph's Coffee",
+   "area": "CentralWorld, Pathum Wan",
+   "address": "1st Fl, CentralWorld, 999/9 Rama I Rd, Pathum Wan, Bangkok 10330",
+   "lat": 13.7465769,
+   "lng": 100.5390414,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "classic",
+    "design",
+    "espresso"
+   ],
+   "why": "Thailand's first Ralph's, on CentralWorld's first floor since Dec 2024: crisp green banquettes, the chocolate cake and preppy iced lattes.",
+   "order": "double-shot iced latte",
+   "insta": "ralphscoffee",
+   "reel": "https://www.instagram.com/reel/DFP0JJbvLm1/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ralph%27s%20Coffee%20CentralWorld%20999%2F9%20Rama%20I%20Rd%20Bangkok",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "bkk-roots",
+   "name": "Roots Coffee",
+   "area": "Thonglor",
+   "address": "The Commons, 335 Thonglor Soi 17, Khlong Tan Nuea, Watthana",
+   "lat": 13.7363,
+   "lng": 100.5808,
+   "rating": null,
+   "match": 94,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Bangkok's defining specialty roaster at The Commons: industrial-minimal bar, farm-direct Thai beans, an iced latte benchmark since 2016.",
+   "order": "double-shot iced latte, regular milk, unsweetened",
+   "insta": "rootsbkk",
+   "reel": "https://www.instagram.com/reel/DVc1iFliG79/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Roots%20Coffee%20The%20Commons%20Thonglor%20Bangkok",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bkk-mtch",
+   "name": "MTCH",
+   "area": "Sukhumvit 23, Asok",
+   "address": "116, 21 Soi Sukhumvit 23, Khlong Toei Nuea, Watthana",
+   "lat": 13.7392,
+   "lng": 100.5645,
+   "rating": null,
+   "match": 93,
+   "tags": [
+    "matcha",
+    "design",
+    "viral"
+   ],
+   "why": "Contemporary matcha bar done seriously: ceremonial grades, clean minimal branches citywide, and a spot on Dua Lipa's Bangkok map.",
+   "order": "iced matcha latte, unsweetened",
+   "insta": "mtch.official",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=MTCH%20Soi%20Sukhumvit%2023%20Bangkok",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bkk-kaizen",
+   "name": "Kaizen Coffee",
+   "area": "Ekkamai",
+   "address": "888 Ekkamai Road (Sukhumvit 63), Khlong Tan Nuea, Watthana",
+   "lat": 13.7397499,
+   "lng": 100.589555,
+   "rating": null,
+   "match": 91,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Melbourne-spirited, architecture-mag standalone in Ekkamai: warm oak, grey brick, nitro on tap and a precise double-shot iced latte.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "kaizencoffeeco",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kaizen%20Coffee%20888%20Ekkamai%20Bangkok",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bkk-nana",
+   "name": "NANA Coffee Roasters",
+   "area": "Ari",
+   "address": "24-26 Soi Ari 4 (Fang Nua), Phahonyothin, Phaya Thai",
+   "lat": 13.7827,
+   "lng": 100.5408,
+   "rating": null,
+   "match": 90,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "Award-winning roaster's lush Ari flagship: greenhouse calm, glass pavilions, and a competition-level espresso and brew bar.",
+   "order": "double-shot iced latte, regular milk, honey",
+   "insta": "nanacoffeeroasters",
+   "reel": null,
+   "reelBy": "danielfooddiary",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=NANA%20Coffee%20Roasters%20Ari%20Bangkok",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bkk-factory",
+   "name": "Factory Coffee",
+   "area": "Phaya Thai",
+   "address": "49 Phaya Thai Road, Thanon Phaya Thai, Ratchathewi",
+   "lat": 13.756,
+   "lng": 100.5337,
+   "rating": null,
+   "match": 90,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Thai barista champion's industrial-chic coffee lab by Phaya Thai BTS: geeky espresso flights, signature iced drinks, zero fuss.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "factorybkk",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Factory%20Coffee%2049%20Phaya%20Thai%20Road%20Bangkok",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "bkk-sarnies",
+   "name": "Sarnies Bangkok",
+   "area": "Charoenkrung, Bang Rak",
+   "address": "101-103 Soi Charoen Krung 44, Bang Rak",
+   "lat": 13.7213,
+   "lng": 100.5143,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "classic",
+    "espresso",
+    "pastry"
+   ],
+   "why": "House-roasted espresso and serious brunch polish in a restored 1920s shophouse: rustic-chic Natif vibes, Bangkok heritage edition.",
+   "order": "double-shot iced latte, regular milk, honey",
+   "insta": "sarniesbangkok",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Sarnies%20Bangkok%20Charoen%20Krung%2044",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "bkk-peace",
+   "name": "Peace Oriental Teahouse",
+   "area": "Sukhumvit 49",
+   "address": "47 Soi Sukhumvit 49/1, Khlong Tan Nuea, Watthana",
+   "lat": 13.7315958,
+   "lng": 100.5759617,
+   "rating": null,
+   "match": 87,
+   "tags": [
+    "matcha",
+    "design",
+    "wellness"
+   ],
+   "why": "Architect-designed zen teahouse: koicha-thick ceremonial matcha, warm wood minimalism and genuine wellness calm off Sukhumvit 49.",
+   "order": "ceremonial iced matcha latte, unsweetened",
+   "insta": "peaceorientalteahouse",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Peace%20Oriental%20Teahouse%20Sukhumvit%2049%20Bangkok",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

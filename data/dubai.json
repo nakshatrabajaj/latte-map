@@ -1,0 +1,267 @@
+{
+ "city": "Dubai",
+ "slug": "dubai",
+ "country": "UAE",
+ "center": [
+  25.2048,
+  55.2708
+ ],
+ "aliases": [
+  "dubai",
+  "jumeirah",
+  "city walk",
+  "difc",
+  "al quoz",
+  "downtown"
+ ],
+ "cafes": [
+  {
+   "id": "dubai-arabica",
+   "name": "% Arabica",
+   "area": "Downtown Dubai",
+   "address": "Ground Floor, Fountain Views, The Dubai Mall, Financial Center Rd, Downtown Dubai",
+   "lat": 25.197,
+   "lng": 55.279,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "% Arabica's UAE flagship: Kyoto minimalism in white and chrome, Slayer-pulled shots by the Burj fountains.",
+   "order": "double-shot iced latte, regular milk, unsweetened",
+   "insta": "arabica.global",
+   "reel": "https://www.instagram.com/reel/Db5S9JqM1oQ/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=%25%20Arabica%20Fountain%20Views%20The%20Dubai%20Mall",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "dubai-ralphs-coffee",
+   "name": "Ralph's Coffee",
+   "area": "Mall of the Emirates, Al Barsha",
+   "address": "First Floor, Mall of the Emirates, Sheikh Zayed Rd, Al Barsha, Dubai",
+   "lat": 25.1179818,
+   "lng": 55.2003754,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "classic",
+    "design",
+    "espresso"
+   ],
+   "why": "The UAE debut beside Polo Ralph Lauren since March 2024: New York's green-and-white classic, Dubai edition, made for a slow mall morning.",
+   "order": "double-shot iced latte",
+   "insta": "ralphscoffee",
+   "reel": "https://www.instagram.com/reel/DeEsYfKDr9a/",
+   "reelBy": "s__nazarina",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ralph%27s%20Coffee%20Mall%20of%20the%20Emirates%20Al%20Barsha%20Dubai",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "dubai-espresso-lab",
+   "name": "The Espresso Lab",
+   "area": "Dubai Design District",
+   "address": "Unit 8, Building 7, Dubai Design District (d3), Dubai",
+   "lat": 25.1883,
+   "lng": 55.2975,
+   "rating": null,
+   "match": 96,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Studio M-designed concrete minimalism and the UAE's most decorated baristas (2025 champs). Exotic varietals, zero compromise - La Cabra energy.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "theespressolab",
+   "reel": "https://www.instagram.com/reel/DWbPCAbjLCz/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=The%20Espresso%20Lab%20Dubai%20Design%20District",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "dubai-orijins",
+   "name": "Orijins",
+   "area": "DIFC",
+   "address": "Gate Village 8, DIFC, Al Mustaqbal St, Dubai",
+   "lat": 25.2134,
+   "lng": 55.2827,
+   "rating": null,
+   "match": 93,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "VSHD's Dezeen-featured cave of raw marble and curved concrete. Sculptural minimalism with a refined espresso program - gallery-cafe perfection.",
+   "order": "double-shot iced latte, regular milk, honey",
+   "insta": "orijins",
+   "reel": "https://www.instagram.com/reel/DFNfgWnyFZA/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Orijins%20Gate%20Village%208%20DIFC%20Dubai",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "dubai-cassette",
+   "name": "Cassette",
+   "area": "Al Quoz",
+   "address": "The Courtyard, Kunooz 1 St, Al Quoz 1, Dubai",
+   "lat": 25.1433,
+   "lng": 55.2234,
+   "rating": null,
+   "match": 91,
+   "tags": [
+    "design",
+    "pastry",
+    "viral"
+   ],
+   "why": "Parisian-soul cafe in Al Quoz's plant-filled Courtyard: rustic-chic interiors, proper patisserie and reels for days. Very Natif of Dubai.",
+   "order": "double-shot iced latte, regular milk, unsweetened + a tart",
+   "insta": "cassettedxb",
+   "reel": "https://www.instagram.com/reel/DanQLdLNuWp/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cassette%20The%20Courtyard%20Al%20Quoz%20Dubai",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "dubai-matcha-club",
+   "name": "Matcha Club",
+   "area": "Al Quoz",
+   "address": "8th St, Al Quoz 1, Dubai",
+   "lat": 25.1511,
+   "lng": 55.2342,
+   "rating": null,
+   "match": 90,
+   "tags": [
+    "matcha",
+    "design",
+    "wellness",
+    "viral"
+   ],
+   "why": "Dubai's sleek Japanese-minimal matcha destination: whisked ceremonial-grade bowls, linen-and-timber courtyards, padel and pilates on the side.",
+   "order": "iced ceremonial matcha latte, skim milk",
+   "insta": "matchadxb",
+   "reel": "https://www.instagram.com/p/CttsOi4pxar/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Matcha%20Club%20Al%20Quoz%20Dubai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "dubai-nightjar",
+   "name": "Nightjar Coffee Roasters",
+   "area": "Alserkal Avenue, Al Quoz",
+   "address": "Warehouse G62, Alserkal Avenue, Al Quoz Industrial 1, Dubai",
+   "lat": 25.1413,
+   "lng": 55.2264,
+   "rating": null,
+   "match": 89,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Industrial roastery inside the Alserkal arts district - beans roasted on site, nitro on tap, ACID-style warehouse energy with gallery hops next door.",
+   "order": "double-shot iced latte on Candy Man beans, unsweetened",
+   "insta": "nightjar.coffee",
+   "reel": "https://www.instagram.com/p/DXbhRhVjLes/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Nightjar%20Coffee%20Roasters%20Alserkal%20Avenue%20Dubai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "dubai-kulture-house",
+   "name": "Kulture House",
+   "area": "Jumeirah 1",
+   "address": "106 Jumeirah St, Jumeirah 1, Dubai",
+   "lat": 25.2256,
+   "lng": 55.2583,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "design",
+    "classic"
+   ],
+   "why": "A 1980s villa turned gallery, concept store and artisanal cafe by the beach - local art on the walls, calm rooms to linger. Pure VNT-gallery mood.",
+   "order": "double-shot iced latte, regular milk, honey",
+   "insta": "kulturehousedubai",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kulture%20House%20106%20Jumeirah%20St%20Dubai",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "dubai-bread-ahead",
+   "name": "Bread Ahead",
+   "area": "Mall of the Emirates",
+   "address": "Level 1, Mall of the Emirates, Al Barsha 1, Dubai",
+   "lat": 25.118,
+   "lng": 55.2004,
+   "rating": null,
+   "match": 86,
+   "tags": [
+    "pastry",
+    "classic",
+    "viral"
+   ],
+   "why": "Borough Market's cult bakery school: pillowy filled doughnuts, cinnamon buns and real croissants, baked in view. Le Petit Four, supersized.",
+   "order": "double-shot iced latte, regular milk + cinnamon bun",
+   "insta": "breadahead",
+   "reel": null,
+   "reelBy": "breadaheaduae",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Bread%20Ahead%20Mall%20of%20the%20Emirates%20Dubai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "dubai-alchemy",
+   "name": "Alchemy",
+   "area": "Jumeirah 2",
+   "address": "Al Wasl Rd, Jumeirah 2, Dubai",
+   "lat": 25.195,
+   "lng": 55.245,
+   "rating": null,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "wellness",
+    "design"
+   ],
+   "why": "A hushed minimalist villa on Al Wasl Road: careful specialty shots, matcha and cakes in a calm, light-washed space made for slow mornings.",
+   "order": "double-shot iced latte, skim milk, maple",
+   "insta": "alchemydubai",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Alchemy%20Al%20Wasl%20Road%20Jumeirah%202%20Dubai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "dubai-common-grounds",
+   "name": "Common Grounds",
+   "area": "Mall of the Emirates",
+   "address": "Level 2, Mall of the Emirates, Al Barsha 1, Dubai",
+   "lat": 25.118,
+   "lng": 55.2004,
+   "rating": null,
+   "match": 82,
+   "tags": [
+    "wellness",
+    "espresso"
+   ],
+   "why": "Tom & Serg's urban cafe: house-roasted specialty coffee, salad bowls and polished city energy - the wellness-brunch done with actual coffee cred.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "_common.grounds_",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Common%20Grounds%20Mall%20of%20the%20Emirates%20Dubai",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "city": "Paris",
+ "slug": "paris",
+ "country": "France",
+ "center": [
+  48.8566,
+  2.3522
+ ],
+ "aliases": [
+  "paris",
+  "le marais",
+  "pigalle"
+ ],
+ "cafes": [
+  {
+   "id": "paris-arabica",
+   "name": "% Arabica",
+   "area": "Carrousel du Louvre, 1st arr.",
+   "address": "99 Rue de Rivoli (Carrousel du Louvre), 75001 Paris",
+   "lat": 48.8627337,
+   "lng": 2.3348359,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Back in Paris: the Carrousel du Louvre boutique reopened July 2025, marble-white counter and a precise iced latte steps from the pyramid.",
+   "order": "double-shot iced latte",
+   "insta": "arabica.global",
+   "reel": "https://www.instagram.com/reel/DZ7BmA-suVJ/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=%25%20Arabica%2099%20Rue%20de%20Rivoli%20Carrousel%20du%20Louvre%20Paris",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "paris-kitsune",
+   "name": "Café Kitsuné Palais Royal",
+   "area": "Palais Royal",
+   "address": "51 Galerie de Montpensier, 75001 Paris",
+   "lat": 48.8655529,
+   "lng": 2.3373575,
+   "rating": null,
+   "match": 97,
+   "tags": [
+    "design",
+    "espresso",
+    "matcha",
+    "viral"
+   ],
+   "why": "Fashion-brand polish under the Palais Royal arcades: fox-stamped cups, proper espresso and matcha, garden-side tables.",
+   "order": "double-shot iced latte or iced matcha, unsweetened",
+   "insta": "cafekitsune",
+   "reel": "https://www.instagram.com/reel/DbEdd5WN5nZ/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Kitsune%20Palais%20Royal%2051%20Galerie%20de%20Montpensier%20Paris",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "paris-ralphs",
+   "name": "Ralph's Coffee",
+   "area": "Saint-Germain-des-Prés",
+   "address": "173 Bd Saint-Germain, 75006 Paris",
+   "lat": 48.8542083,
+   "lng": 2.330751,
+   "rating": null,
+   "match": 96,
+   "tags": [
+    "design",
+    "classic",
+    "espresso"
+   ],
+   "why": "Ralph's Coffee in a 17th-century Left Bank mansion: tartan, crystal chandeliers and that green-cup polish.",
+   "order": "double-shot iced latte, regular milk",
+   "insta": "ralphscoffee",
+   "reel": "https://www.instagram.com/reel/DfDJpgGI6oM/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ralph%27s%20Coffee%20173%20Boulevard%20Saint-Germain%20Paris",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "paris-nuances",
+   "name": "Café Nuances",
+   "area": "Le Marais",
+   "address": "51 Rue des Francs-Bourgeois, 75004 Paris",
+   "lat": 48.8588896,
+   "lng": 2.3583393,
+   "rating": null,
+   "match": 94,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "Crosby Studios' chrome-and-ombre espresso bar (opened 2025) - futuristic crushed-metal counter, very serious shots, very reel.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "cafenuances",
+   "reel": "https://www.instagram.com/reel/DQmfwNljV9N",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Nuances%2051%20Rue%20des%20Francs-Bourgeois%20Paris",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "paris-substance",
+   "name": "Substance Café",
+   "area": "Montorgueil",
+   "address": "30 Rue Dussoubs, 75002 Paris",
+   "lat": 48.866267,
+   "lng": 2.3491856,
+   "rating": null,
+   "match": 93,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "A 15-seat U-shaped bar, no takeaway, no sugar: espresso as theatre, with baristas who talk you through every cup.",
+   "order": "double-shot iced latte, no sugar (house rule)",
+   "insta": "substancecafe",
+   "reel": "https://www.instagram.com/reel/DUXkGdfDYPT/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Substance%20Cafe%2030%20Rue%20Dussoubs%20Paris",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "paris-partisan",
+   "name": "Partisan Café Artisanal",
+   "area": "Le Marais",
+   "address": "36 Rue de Turbigo, 75003 Paris",
+   "lat": 48.8646471,
+   "lng": 2.3530675,
+   "rating": null,
+   "match": 90,
+   "tags": [
+    "espresso",
+    "design",
+    "pastry"
+   ],
+   "why": "Light-flooded gallery-white roastery with world-class beans roasted in-house: VNT Madrid mood, plus proper cakes.",
+   "order": "double-shot iced latte, skim",
+   "insta": "parispartisancafe",
+   "reel": null,
+   "reelBy": "drewmillum28",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Partisan%20Cafe%20Artisanal%2036%20Rue%20de%20Turbigo%20Paris",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "paris-dreaminman",
+   "name": "Dreamin Man",
+   "area": "Oberkampf",
+   "address": "140 Rue Amelot, 75011 Paris",
+   "lat": 48.8652616,
+   "lng": 2.366449,
+   "rating": null,
+   "match": 89,
+   "tags": [
+    "espresso",
+    "pastry",
+    "design"
+   ],
+   "why": "Tiny Japanese-run counter, all warm wood and quiet precision; cult espresso, pour-over and homemade cakes and scones.",
+   "order": "double-shot iced latte, whole milk",
+   "insta": "dreaminman_paris",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Dreamin%20Man%20140%20Rue%20Amelot%20Paris",
+   "anchor": false,
+   "price": "$"
+  },
+  {
+   "id": "paris-kb",
+   "name": "KB CaféShop",
+   "area": "South Pigalle",
+   "address": "53 Av. Trudaine, 75009 Paris",
+   "lat": 48.8806699,
+   "lng": 2.340791,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "espresso",
+    "classic"
+   ],
+   "why": "The SoPi roaster that kick-started Paris specialty coffee; sunny Trudaine terrace and benchmark espresso since 2010.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "kbcoffeeroasters",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=KB%20CafeShop%2053%20Avenue%20Trudaine%20Paris",
+   "anchor": false,
+   "price": "$"
+  },
+  {
+   "id": "paris-bonne",
+   "name": "Bønne",
+   "area": "Montmartre",
+   "address": "56 Rue Labat, 75018 Paris",
+   "lat": 48.8889861,
+   "lng": 2.3468321,
+   "rating": null,
+   "match": 87,
+   "tags": [
+    "pastry",
+    "espresso",
+    "design"
+   ],
+   "why": "Paris's first Norwegian coffee shop: cinnamon-cardamom skillingsboller, Oslo-roasted beans and a cosy Nordic room.",
+   "order": "double-shot iced latte + cinnamon roll",
+   "insta": "bonne.montmartre",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Bonne%2056%20Rue%20Labat%20Paris",
+   "anchor": false,
+   "price": "$"
+  },
+  {
+   "id": "paris-grolet",
+   "name": "Cédric Grolet Opéra",
+   "area": "Opéra",
+   "address": "35 Av. de l'Opéra, 75002 Paris",
+   "lat": 48.8679572,
+   "lng": 2.3331957,
+   "rating": null,
+   "match": 86,
+   "tags": [
+    "pastry",
+    "viral"
+   ],
+   "why": "Trompe-l'oeil fruit sculptures and viennoiserie from pastry's biggest star; the tea-room counter makes it a true stop, not just a box to-go.",
+   "order": "iced latte + the trompe-l'oeil fruit of the season",
+   "insta": "cedricgrolet",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cedric%20Grolet%20Opera%2035%20Avenue%20de%20l%27Opera%20Paris",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "paris-noir",
+   "name": "Noir - Coffee Shop & Torréfacteur",
+   "area": "Île Saint-Louis",
+   "address": "63 Rue Saint-Louis en l'Île, 75004 Paris",
+   "lat": 48.8524222,
+   "lng": 2.3547336,
+   "rating": null,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Paris-roasted beans in a sleek black-on-stone shop on the island's spine - a chic pit stop between the quais.",
+   "order": "double-shot iced latte, skim",
+   "insta": "noircoffeeshop",
+   "reel": "https://www.instagram.com/reel/C_LftftoXyV",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Noir%20Coffee%20Shop%2063%20Rue%20Saint-Louis%20en%20l%27Ile%20Paris",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "paris-umami",
+   "name": "Umami Matcha Café",
+   "area": "Haut Marais",
+   "address": "22 Rue Béranger, 75003 Paris",
+   "lat": 48.8665087,
+   "lng": 2.3635888,
+   "rating": null,
+   "match": 84,
+   "tags": [
+    "matcha",
+    "wellness",
+    "design"
+   ],
+   "why": "Paris's original matcha cafe: chasen-whisked imperial bowls, matcha patisserie and a calm, green-accented room.",
+   "order": "iced ceremonial matcha latte, unsweetened",
+   "insta": "umamimatchacafe",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Umami%20Matcha%20Cafe%2022%20Rue%20Beranger%20Paris",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "paris-telescope",
+   "name": "Télescope Café",
+   "area": "Palais Royal",
+   "address": "5 Rue Villédo, 75001 Paris",
+   "lat": 48.866146,
+   "lng": 2.3363625,
+   "rating": null,
+   "match": 83,
+   "tags": [
+    "espresso",
+    "classic",
+    "design"
+   ],
+   "why": "A pioneer of Paris specialty coffee in a tiny minimalist room near Palais Royal; roasts its own, zero fuss, all craft.",
+   "order": "double-shot iced latte, whole milk",
+   "insta": "telescopecafe",
+   "reel": "https://www.instagram.com/p/DQB-AhEiJcT/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Telescope%20Cafe%205%20Rue%20Villedo%20Paris",
+   "anchor": false,
+   "price": "$"
+  }
+ ]
+}

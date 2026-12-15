@@ -1,0 +1,244 @@
+{
+ "city": "Hong Kong",
+ "slug": "hong-kong",
+ "country": "Hong Kong",
+ "center": [
+  22.2819,
+  114.1577
+ ],
+ "aliases": [
+  "hong kong",
+  "hk",
+  "central",
+  "sheung wan",
+  "kowloon"
+ ],
+ "cafes": [
+  {
+   "id": "hk-arabica",
+   "name": "% Arabica",
+   "area": "Kennedy Town",
+   "address": "Shop 4, G/F, Grand Fortune Mansion, 1 Davis Street, Kennedy Town",
+   "lat": 22.2834,
+   "lng": 114.125,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "% Arabica on the Kennedy Town waterfront: chrome espresso bar, harbour light, and the Kyoto-clean iced latte that started it all.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "arabica.global",
+   "reel": "https://www.instagram.com/reel/DedIH5tpMda/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=%25%20Arabica%20Kennedy%20Town%20Davis%20Street%20Hong%20Kong",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "hk-ralphs-coffee",
+   "name": "Ralph's Coffee",
+   "area": "Ocean Terminal, Harbour City, Tsim Sha Tsui",
+   "address": "Shop OT313, Ocean Terminal, Harbour City, 3-27 Canton Rd, Tsim Sha Tsui, Hong Kong",
+   "lat": 22.2952245,
+   "lng": 114.1676059,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "classic",
+    "design",
+    "espresso"
+   ],
+   "why": "The brand's original Asia outpost at Ocean Terminal: green awning, brass details and harbour light with Ralph's Roast pulled properly.",
+   "order": "double-shot iced latte",
+   "insta": "ralphscoffee",
+   "reel": "https://www.instagram.com/reel/DMLNmQWSQTu/",
+   "reelBy": "with.edith",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ralph%27s%20Coffee%20OT313%20Ocean%20Terminal%20Harbour%20City%20Tsim%20Sha%20Tsui%20Hong%20Kong",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "hk-matchali",
+   "name": "Matchali",
+   "area": "Central",
+   "address": "Shop 2, G/F, 12-14 Lyndhurst Terrace, Central",
+   "lat": 22.2822,
+   "lng": 114.1547,
+   "rating": null,
+   "match": 96,
+   "tags": [
+    "matcha",
+    "design",
+    "wellness",
+    "viral"
+   ],
+   "why": "Sleek homegrown matcha bar with Jade-Madrid energy: ceremonial Uji matcha whisked to order in a minimal new Central space, opened Dec 2025.",
+   "order": "iced matcha latte, unsweetened",
+   "insta": "matchali_hk",
+   "reel": "https://www.instagram.com/reel/DSeJeaXkRGi/",
+   "reelBy": "matchali_hk",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Matchali%20Lyndhurst%20Terrace%20Central%20Hong%20Kong",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hk-noc",
+   "name": "NOC Coffee Co.",
+   "area": "Sheung Wan",
+   "address": "G/F, 18 Gough Street, Sheung Wan",
+   "lat": 22.2843,
+   "lng": 114.152,
+   "rating": null,
+   "match": 93,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Gallery-white minimalism by Studio Adjective and champion-level house roasts: VNT Madrid mood with a serious double shot.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "noccoffeeco",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=NOC%20Coffee%20Co%2018%20Gough%20Street%20Hong%20Kong",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hk-fineprint",
+   "name": "Fineprint",
+   "area": "SoHo, Central",
+   "address": "G/F, 38 Peel Street, SoHo, Central",
+   "lat": 22.2829,
+   "lng": 114.1526,
+   "rating": null,
+   "match": 90,
+   "tags": [
+    "espresso",
+    "pastry"
+   ],
+   "why": "Aussie-style espresso bar open from dawn: punchy double shots, proper croissants, and a neighbourhood-cool fit-out still expanding in 2025.",
+   "order": "double-shot iced latte, regular milk, honey",
+   "insta": "fineprint.hk",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Fineprint%2038%20Peel%20Street%20Central%20Hong%20Kong",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hk-bluebottle",
+   "name": "Blue Bottle Coffee",
+   "area": "Central",
+   "address": "G/F-1/F, 38 Lyndhurst Terrace, Central",
+   "lat": 22.2825,
+   "lng": 114.1538,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Jo Nagasaka's two-storey minimalist flagship: polished single-origin espresso with Ralph's-level brand finesse, steps from Matchali.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "bluebottle",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Blue%20Bottle%20Coffee%2038%20Lyndhurst%20Terrace%20Hong%20Kong",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "hk-bakehouse",
+   "name": "Bakehouse",
+   "area": "Wan Chai",
+   "address": "G/F, 14 Tai Wong Street East, Wan Chai",
+   "lat": 22.2753,
+   "lng": 114.17,
+   "rating": null,
+   "match": 87,
+   "tags": [
+    "pastry",
+    "viral"
+   ],
+   "why": "Gregoire Michaud's cult bakery: flaky croissants and the famous sourdough egg tarts worth the queue. Pastry first, iced latte alongside.",
+   "order": "iced latte + sourdough egg tart",
+   "insta": "bakehousehk",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Bakehouse%2014%20Tai%20Wong%20Street%20East%20Wan%20Chai%20Hong%20Kong",
+   "anchor": false,
+   "price": "$"
+  },
+  {
+   "id": "hk-coffee-academics",
+   "name": "The Coffee Academics",
+   "area": "Tsim Sha Tsui",
+   "address": "Shop 4201K, Gateway Arcade, Harbour City, Tsim Sha Tsui",
+   "lat": 22.2995,
+   "lng": 114.1685,
+   "rating": null,
+   "match": 85,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "HK's OG specialty brand reborn at Harbour City in 2025: greenhouse-style cafe, in-store micro-roastery and a glampground terrace.",
+   "order": "double-shot iced latte, regular milk, maple",
+   "insta": "thecoffeeacademics",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=The%20Coffee%20Academics%20Harbour%20City%20Tsim%20Sha%20Tsui",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "hk-halfway",
+   "name": "Halfway Coffee",
+   "area": "Sheung Wan",
+   "address": "G/F, 26 Upper Lascar Row (Cat Street), Sheung Wan",
+   "lat": 22.2843,
+   "lng": 114.1499,
+   "rating": null,
+   "match": 83,
+   "tags": [
+    "classic",
+    "espresso",
+    "viral"
+   ],
+   "why": "Old-world-chic coffee on antique Cat Street, served in vintage Hong Kong porcelain: Elephantine charm with a Cantonese accent.",
+   "order": "double-shot iced latte, regular milk, unsweetened",
+   "insta": "halfwaycoffee",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Halfway%20Coffee%2026%20Upper%20Lascar%20Row%20Sheung%20Wan%20Hong%20Kong",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "hk-winstons",
+   "name": "Winstons Coffee",
+   "area": "Sai Ying Pun",
+   "address": "Shop 4, 213 Queen's Road West, Sai Ying Pun",
+   "lat": 22.2867,
+   "lng": 114.1445,
+   "rating": null,
+   "match": 80,
+   "tags": [
+    "classic",
+    "espresso",
+    "design"
+   ],
+   "why": "Art-deco cinema sign, marble-and-wood corner bar: proper espresso by day, martinis by night. Neighbourhood polish, zero kitsch.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "winstonscoffee",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Winstons%20Coffee%20213%20Queen's%20Road%20West%20Sai%20Ying%20Pun",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "city": "Abu Dhabi",
+ "slug": "abu-dhabi",
+ "country": "UAE",
+ "center": [
+  24.4539,
+  54.3773
+ ],
+ "aliases": [
+  "abu dhabi",
+  "al zeina",
+  "saadiyat",
+  "al maryah",
+  "al bateen"
+ ],
+ "cafes": [
+  {
+   "id": "abudhabi-arabica",
+   "name": "% Arabica",
+   "area": "Al Maryah Island",
+   "address": "Level 1, The Galleria Al Maryah Island, Hamouda Bin Ali Al Dhaheri St, Abu Dhabi",
+   "lat": 24.5014,
+   "lng": 54.3891,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "% Arabica in the capital: the same Kyoto-white counter and precise shots, perched on Level 1 with Al Maryah waterfront views.",
+   "order": "double-shot iced latte, regular milk, unsweetened",
+   "insta": "arabica.global",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=%25%20Arabica%20The%20Galleria%20Al%20Maryah%20Island%20Abu%20Dhabi",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "abudhabi-coffee-architecture",
+   "name": "Coffee Architecture",
+   "area": "Mamsha Al Saadiyat",
+   "address": "Mamsha Al Saadiyat promenade, Saadiyat Island, Abu Dhabi",
+   "lat": 24.5386,
+   "lng": 54.4078,
+   "rating": null,
+   "match": 93,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "Often called the capital's best specialty cup: an airy, design-led room on the Saadiyat beach promenade, all clean lines and Gulf light.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "coffee_architecture",
+   "reel": "https://www.instagram.com/reel/DUqo_5rjBRM/",
+   "reelBy": "coffee_architecture",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Coffee%20Architecture%20Mamsha%20Al%20Saadiyat%20Abu%20Dhabi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "abudhabi-espresso-lab",
+   "name": "The Espresso Lab",
+   "area": "Qasr Al Hosn, Al Hisn",
+   "address": "Qasr Al Hosn Cultural Park, Al Hisn St, Abu Dhabi",
+   "lat": 24.4823,
+   "lng": 54.3553,
+   "rating": null,
+   "match": 92,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "The champion roastery's minimalist pavilion beside the city's oldest fort: exotic varietals and museum-grade calm from the d3 team.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "theespressolab",
+   "reel": "https://www.instagram.com/reel/DfFHtqiIS8T/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=The%20Espresso%20Lab%20Qasr%20Al%20Hosn%20Abu%20Dhabi",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "abudhabi-mysk",
+   "name": "Mysk",
+   "area": "Saadiyat Island",
+   "address": "Near NYU Abu Dhabi, Saadiyat Island, Abu Dhabi",
+   "lat": 24.5238,
+   "lng": 54.4348,
+   "rating": null,
+   "match": 88,
+   "tags": [
+    "design",
+    "wellness"
+   ],
+   "why": "Cafe-meets-flower-shop by NYUAD: floor-to-ceiling light, fresh bakes and florals in a beautifully composed room. Pura Vida polish, Saadiyat calm.",
+   "order": "double-shot iced latte, skim milk, honey",
+   "insta": "mysk.ae",
+   "reel": "https://www.instagram.com/reel/DFm0C_8Tm2v/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Mysk%20cafe%20NYU%20Abu%20Dhabi%20Saadiyat",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "abudhabi-stead-bakery",
+   "name": "Stead Bakery",
+   "area": "Al Zeina, Al Raha Beach",
+   "address": "Al Zeina, Al Raha Beach, Abu Dhabi",
+   "lat": 24.457,
+   "lng": 54.6142,
+   "rating": null,
+   "match": 87,
+   "tags": [
+    "pastry",
+    "classic"
+   ],
+   "why": "Al Zeina's cosy artisan bakery: scratch pastries, proper coffee and neighbourhood warmth - the old-world Elephantine spirit lives on here.",
+   "order": "double-shot iced latte, regular milk + a croissant",
+   "insta": "steadbakery",
+   "reel": "https://www.instagram.com/reel/DcNsjitIFyi/",
+   "reelBy": "steadbakery",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Stead%20Bakery%20Al%20Zeina%20Abu%20Dhabi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "abudhabi-cartel",
+   "name": "Cartel Coffee Roasters",
+   "area": "Al Qana",
+   "address": "Al Qana waterfront, Rabdan, Abu Dhabi",
+   "lat": 24.4028,
+   "lng": 54.4984,
+   "rating": null,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "viral"
+   ],
+   "why": "Abu Dhabi's leading homegrown roaster: locally roasted single origins and in-house pastries at its marina-side flagship. Serious bean program.",
+   "order": "double-shot iced latte, skim milk, unsweetened",
+   "insta": "cartelcoffeeroasters",
+   "reel": "https://www.instagram.com/reel/DbIvmmitLpj/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cartel%20Coffee%20Roasters%20Al%20Qana%20Abu%20Dhabi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "abudhabi-hy-bakery",
+   "name": "hy Bakery",
+   "area": "Al Maryah Island",
+   "address": "Level 3, Section B, The Galleria Al Maryah Island, Abu Dhabi",
+   "lat": 24.5014,
+   "lng": 54.3891,
+   "rating": null,
+   "match": 83,
+   "tags": [
+    "pastry",
+    "matcha",
+    "espresso"
+   ],
+   "why": "Eight Ceylon cinnamon rolls (cream cheese pecan!), sourdough, croissants plus Uji matcha and specialty coffee, all at one counter.",
+   "order": "double-shot iced latte, regular milk + cream cheese pecan roll",
+   "insta": "hybakery.ae",
+   "reel": "https://www.instagram.com/reel/DeoSxnzttwR/",
+   "reelBy": "filmedbyfatima",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=hy%20Bakery%20The%20Galleria%20Al%20Maryah%20Island%20Abu%20Dhabi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "abudhabi-art-house",
+   "name": "Art House Cafe",
+   "area": "Al Bateen",
+   "address": "Villa 15, behind Al Bateen Mall, Al Bateen, Abu Dhabi",
+   "lat": 24.4602,
+   "lng": 54.3477,
+   "rating": null,
+   "match": 78,
+   "tags": [
+    "classic",
+    "design"
+   ],
+   "why": "An award-winning villa cafe beside Etihad Modern Art Gallery: eclectic old-world rooms full of art, for days that call for charm over chrome.",
+   "order": "double-shot iced latte, regular milk, honey",
+   "insta": "arthousecafead",
+   "reel": "https://www.instagram.com/reel/DNDcpZQTyaP/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Art%20House%20Cafe%20Al%20Bateen%20Abu%20Dhabi",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

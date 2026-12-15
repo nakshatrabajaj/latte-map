@@ -1,0 +1,245 @@
+{
+ "city": "Delhi NCR",
+ "slug": "delhi-ncr",
+ "country": "India",
+ "center": [
+  28.6139,
+  77.209
+ ],
+ "aliases": [
+  "delhi",
+  "new delhi",
+  "gurgaon",
+  "gurugram",
+  "noida",
+  "delhi ncr"
+ ],
+ "cafes": [
+  {
+   "id": "delhi-subko",
+   "name": "Subko Lodhi Colony (LoCol)",
+   "area": "Lodhi Colony",
+   "address": "F/6, New Khanna Market, Block D, Lodhi Colony, New Delhi 110003",
+   "lat": 28.5799809,
+   "lng": 77.2213659,
+   "rating": 4.5,
+   "match": 95,
+   "tags": [
+    "design",
+    "espresso",
+    "matcha",
+    "pastry",
+    "viral"
+   ],
+   "why": "Subko's 2025 Delhi flagship in a heritage Lodhi Colony structure: craft espresso, its Delhi matcha debut and the bakehouse pastries, all reel-famous.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "subkocoffee",
+   "reel": "https://www.instagram.com/reel/DbNSiQBBjAM/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Subko%20Lodhi%20Colony%2C%20F/6%20New%20Khanna%20Market%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "delhi-bluetokai",
+   "name": "Blue Tokai Coffee | Champa Gali",
+   "area": "Saidulajab, Saket",
+   "address": "Khasra 258, Lane 3, Champa Gali, Saidulajab, Saket, New Delhi 110030",
+   "lat": 28.5172756,
+   "lng": 77.2000871,
+   "rating": 4.4,
+   "match": 89,
+   "tags": [
+    "espresso",
+    "design",
+    "classic"
+   ],
+   "why": "The original roastery-cafe that started India's specialty wave, tucked in arty Champa Gali with a bookshop for company. Pilgrimage-worthy.",
+   "order": "double-shot iced latte, single-origin",
+   "insta": "bluetokaicoffee",
+   "reel": "https://www.instagram.com/reel/DWAs_FYkvk6/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Blue%20Tokai%20Coffee%20Saidulajab%2C%20Khasra%20258%20Lane%203%2C%20Champa%20Gali%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "delhi-hinoki",
+   "name": "HINOKI - Slow Bar",
+   "area": "Humayunpur, Safdarjung Enclave",
+   "address": "Lower Ground Floor, 139/A, Humayunpur, Safdarjung Enclave, New Delhi 110029",
+   "lat": 28.56027,
+   "lng": 77.1948126,
+   "rating": 4.7,
+   "match": 88,
+   "tags": [
+    "matcha",
+    "design",
+    "viral"
+   ],
+   "why": "A tiny Japanese-inspired slow bar whisking okumidori matcha and hand brews in front of you; Delhi's quietly viral answer to Madrid's matcha bars.",
+   "order": "iced matcha latte, adjustable sweetness at zero",
+   "insta": "hinokislowbar",
+   "reel": "https://www.instagram.com/reel/DLrWymuR-AX/?hl=en",
+   "reelBy": "chefed_it",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=HINOKI%20Slow%20Bar%2C%20139/A%20Humayunpur%2C%20Safdarjung%20Enclave%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "delhi-perch",
+   "name": "Perch Wine & Coffee Bar",
+   "area": "Khan Market",
+   "address": "71, Khan Market, Rabindra Nagar, New Delhi 110003",
+   "lat": 28.5999714,
+   "lng": 77.2262857,
+   "rating": 4.4,
+   "match": 87,
+   "tags": [
+    "design",
+    "espresso",
+    "classic"
+   ],
+   "why": "Bleached-wood minimalism over Khan Market with a serious espresso and manual-brew program that segues into wine; Ralph's-level polish.",
+   "order": "double-shot iced latte, skim milk",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DXBqA9hArAr/",
+   "reelBy": "perchindelhi",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Perch%20Wine%20%26%20Coffee%20Bar%2C%2071%20Khan%20Market%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "delhi-cafedori",
+   "name": "Cafe Dori",
+   "area": "Dhan Mill, Chhatarpur",
+   "address": "Dhan Mill Compound, 100 Feet Rd, SSN Marg, Chhatarpur, New Delhi 110074",
+   "lat": 28.5038869,
+   "lng": 77.1849283,
+   "rating": 4.4,
+   "match": 86,
+   "tags": [
+    "design",
+    "espresso",
+    "pastry"
+   ],
+   "why": "Nappa Dori's warehouse-chic atelier cafe in Dhan Mill: concrete, leather and light, with European bakes and a dependable espresso bar.",
+   "order": "double-shot iced latte + croissant",
+   "insta": "cafe.dori",
+   "reel": "https://www.instagram.com/reel/DZF2v0VurUG/?hl=en",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Dori%2C%20Dhan%20Mill%20Compound%2C%20100%20Feet%20Rd%2C%20Chhatarpur%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "delhi-colocal",
+   "name": "Colocal",
+   "area": "Dhan Mill, Chhatarpur",
+   "address": "Shed 21B, The Dhan Mill Compound, 100 Feet Rd, Chhatarpur, New Delhi 110074",
+   "lat": 28.5046439,
+   "lng": 77.1850367,
+   "rating": 4.3,
+   "match": 83,
+   "tags": [
+    "design",
+    "pastry"
+   ],
+   "why": "Bean-to-bar chocolate factory-cafe with a sleek terrace; watch cacao become bar, then pair single-origin hot or iced mocha with dark-chocolate bakes.",
+   "order": "iced mocha with house dark chocolate",
+   "insta": "colocalchocolates",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Colocal%20Chocolates%2C%20Dhan%20Mill%20Compound%2C%20Chhatarpur%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "gurgaon-suchalis",
+   "name": "Suchali's Artisan Bakehouse",
+   "area": "Golf Course Road, Gurugram",
+   "address": "Shop 20, Emaar Palm Springs Plaza, Golf Course Rd, Gurugram 122009",
+   "lat": 28.4454357,
+   "lng": 77.1012921,
+   "rating": 4.3,
+   "match": 77,
+   "tags": [
+    "pastry"
+   ],
+   "why": "NCR's cult laminated-pastry counter: butter croissants, cruffins and s'mores bakes that built a delivery fandom before the Gurgaon cafe.",
+   "order": "iced latte + pistachio-raspberry croissant",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Suchalis%20Artisan%20Bakehouse%2C%20Emaar%20Palm%20Springs%20Plaza%2C%20Golf%20Course%20Rd%2C%20Gurugram",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "delhi-devans",
+   "name": "Devan's South Indian Coffee & Tea",
+   "area": "Khanna Market, Lodhi Colony",
+   "address": "131, Khanna Market Rd, Block D, Lodhi Colony, New Delhi 110003",
+   "lat": 28.5798971,
+   "lng": 77.2219581,
+   "rating": 4.6,
+   "match": 77,
+   "tags": [
+    "classic",
+    "espresso"
+   ],
+   "why": "Roasting in Delhi since 1962, now a small third-generation coffee bar; old-world beans-and-burlap charm a short walk from Subko.",
+   "order": "double-shot iced latte, house roast",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Devan%27s%20South%20Indian%20Coffee%20and%20Tea%2C%20131%20Khanna%20Market%2C%20Lodhi%20Colony%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$"
+  },
+  {
+   "id": "delhi-lopera",
+   "name": "L'Opera",
+   "area": "Khan Market",
+   "address": "Shop No. 5B, Khan Market, Rabindra Nagar, New Delhi 110003",
+   "lat": 28.5997421,
+   "lng": 77.2261881,
+   "rating": 4.1,
+   "match": 76,
+   "tags": [
+    "pastry",
+    "classic"
+   ],
+   "why": "Delhi's polished French patisserie institution: eclairs, macarons and proper croissants in Khan Market; Le Petit Four comfort.",
+   "order": "iced latte + croissant",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=L%27Opera%20Khan%20Market%2C%20Shop%205B%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "delhi-rush",
+   "name": "Rush - Coffee | Matcha | Goods",
+   "area": "Greater Kailash I",
+   "address": "M32, S Swaran Singh Bhandari Marg, M Block, Greater Kailash I, New Delhi 110048",
+   "lat": 28.5489047,
+   "lng": 77.235784,
+   "rating": 3.6,
+   "match": 76,
+   "tags": [
+    "matcha",
+    "viral"
+   ],
+   "why": "New GK-1 counter pouring ceremonial-grade matcha and coffee for the 2025 matcha wave; small, trendy and firmly on Delhi's reel circuit.",
+   "order": "iced ceremonial matcha latte, unsweetened",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Rush%20Coffee%20Matcha%20Goods%2C%20M32%20M%20Block%20Market%2C%20Greater%20Kailash%201%2C%20New%20Delhi",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

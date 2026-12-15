@@ -1,0 +1,228 @@
+{
+ "tagWeight": {
+  "classic": 1,
+  "design": 1,
+  "matcha": 1,
+  "pastry": 1
+ },
+ "reels": [
+  {
+   "id": "reel-DgfW2QwB4zs-en",
+   "name": "E N Coffee",
+   "city": "Hong Kong",
+   "area": "Sheung Wan",
+   "address": "Shop B, LG/F, Wah Shin House, 6-10 Shin Hing Street, Central, Hong Kong",
+   "lat": 22.2839734,
+   "lng": 114.1521705,
+   "match": 87,
+   "tags": [
+    "espresso",
+    "design",
+    "viral"
+   ],
+   "why": "The cult minimalist coffee-and-tea bar on the Shin Hing St steps: sit outside on the stairs with your cup.",
+   "order": "iced latte on the steps",
+   "insta": "en_coffeehk",
+   "reel": "https://www.instagram.com/reel/DgfW2QwB4zs/",
+   "reelBy": "nikl0w",
+   "hours": "Daily 10:00-19:00",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=E%20N%20Coffee%206-10%20Shin%20Hing%20Street%20Hong%20Kong"
+  },
+  {
+   "id": "reel-DgfW2QwB4zs-moonary",
+   "name": "Moonary Coffee",
+   "city": "Hong Kong",
+   "area": "Central",
+   "address": "G/F, 25 Aberdeen Street, Central, Hong Kong",
+   "lat": 22.2837362,
+   "lng": 114.1525981,
+   "match": 86,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "From a best-of-HK roundup: a specialty bar on the Aberdeen St slope in SoHo, steps from Fineprint and NOC.",
+   "order": "double-shot iced latte",
+   "insta": "moonarycoffee",
+   "reel": "https://www.instagram.com/reel/DgfW2QwB4zs/",
+   "reelBy": "nikl0w",
+   "hours": "Sun-Thu 9am-7pm, Fri-Sat 9am-9pm",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Moonary%20Coffee%2025%20Aberdeen%20Street%20Central%20Hong%20Kong"
+  },
+  {
+   "id": "reel-DgfW2QwB4zs-uncleben",
+   "name": "Uncle Ben Coffee",
+   "city": "Hong Kong",
+   "area": "Fortress Hill",
+   "address": "Shop 7, G/F, Fu Lee Loy Mansion, 9-27 King Wah Road, Fortress Hill, Hong Kong",
+   "lat": 22.2886546,
+   "lng": 114.1918279,
+   "match": 80,
+   "tags": [
+    "espresso",
+    "classic"
+   ],
+   "why": "A tiny owner-run brew bar in Fortress Hill that regulars rave about, a coffee-purist detour off the usual trail.",
+   "order": "the barista's pick, iced",
+   "insta": "uncle.ben.coffee",
+   "reel": "https://www.instagram.com/reel/DgfW2QwB4zs/",
+   "reelBy": "nikl0w",
+   "hours": "Tue-Fri 8:30am-5pm, Sat-Sun & PH 12pm-6pm, closed Mon",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Uncle%20Ben%20Coffee%209-27%20King%20Wah%20Road%20Fortress%20Hill%20Hong%20Kong"
+  },
+  {
+   "id": "reel-DgfW2QwB4zs-oma",
+   "name": "oma Coffee Roaster",
+   "city": "Hong Kong",
+   "area": "Tai Hang",
+   "address": "G/F, 9 Wun Sha Street, Tai Hang, Hong Kong",
+   "lat": 22.27898,
+   "lng": 114.19271,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "A small-batch roaster's cafe on Wun Sha St in village-quiet Tai Hang: serious house roasts, calm room.",
+   "order": "double-shot iced latte",
+   "insta": "omacoffeeroaster",
+   "reel": "https://www.instagram.com/reel/DgfW2QwB4zs/",
+   "reelBy": "nikl0w",
+   "hours": "Daily 8:30am-6pm",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=oma%20Coffee%20Roaster%209%20Wun%20Sha%20Street%20Tai%20Hang%20Hong%20Kong"
+  },
+  {
+   "id": "reel-DgfW2QwB4zs-projectc",
+   "name": "project c",
+   "city": "Hong Kong",
+   "area": "Causeway Bay",
+   "address": "G/F, 29 Hysan Avenue, Causeway Bay, Hong Kong",
+   "lat": 22.278168,
+   "lng": 114.184135,
+   "match": 84,
+   "tags": [
+    "espresso",
+    "pastry",
+    "design"
+   ],
+   "why": "A hidden-in-plain-sight specialty bar on Hysan Ave by Lee Gardens: good coffee with pastries between shops.",
+   "order": "iced latte + a pastry",
+   "insta": "projectchk",
+   "reel": "https://www.instagram.com/reel/DgfW2QwB4zs/",
+   "reelBy": "nikl0w",
+   "hours": "Daily 8am-6pm",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=project%20c%2029%20Hysan%20Avenue%20Causeway%20Bay%20Hong%20Kong"
+  },
+  {
+   "id": "reel-DfrbHhugDdP",
+   "name": "Sancha Matcha",
+   "city": "London",
+   "area": "White City",
+   "address": "Westfield London, Ariel Way, White City, London W12",
+   "lat": 51.507487,
+   "lng": -0.220821,
+   "match": 88,
+   "tags": [
+    "matcha",
+    "pastry",
+    "viral"
+   ],
+   "why": "The creamiest matcha at Westfield White City: birthday-cake matcha and a matcha misu worth the mall trip.",
+   "order": "matcha misu",
+   "insta": "sanchamatchaa",
+   "reel": "https://www.instagram.com/reel/DfrbHhugDdP/",
+   "reelBy": "nmreats",
+   "hours": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Sancha%20Matcha%20Westfield%20London%20White%20City"
+  },
+  {
+   "id": "reel-DfZCSxXR9WW",
+   "name": "Café Rei",
+   "city": "Madrid",
+   "area": "Malasaña",
+   "address": "Calle de Valverde 31, 28004 Madrid",
+   "lat": 40.4227677,
+   "lng": -3.7017135,
+   "match": 89,
+   "tags": [
+    "matcha",
+    "viral",
+    "design"
+   ],
+   "why": "The REi 'cheese pull': an overflowing ceremonial matcha crowned with soft serve, a block off Gran Vía.",
+   "order": "the overflowing matcha with soft serve",
+   "insta": "cafe__rei",
+   "reel": "https://www.instagram.com/reel/DfZCSxXR9WW/",
+   "reelBy": "cafe__rei",
+   "hours": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Rei%20Calle%20de%20Valverde%2031%20Madrid"
+  },
+  {
+   "id": "reel-kohi-madrid",
+   "name": "Kōhī",
+   "city": "Madrid",
+   "area": "Chueca",
+   "address": "Calle de Hortaleza 73, 28004 Madrid",
+   "lat": 40.4250188,
+   "lng": -3.6979162,
+   "match": 92,
+   "tags": [
+    "matcha",
+    "pastry",
+    "design",
+    "viral"
+   ],
+   "why": "A Japanese matcha-and-coffee bar on Hortaleza: cloud matcha lattes, mochi, an indoor tree.",
+   "order": "cloud coconut matcha latte + mochi",
+   "insta": "kohi.bakery",
+   "reel": null,
+   "reelBy": "gregoryandrade17",
+   "hours": "Daily 9:00-20:00",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=K%C5%8Dh%C4%AB%20Calle%20de%20Hortaleza%2073%20Madrid"
+  },
+  {
+   "id": "reel-DfxQyn_MoKe",
+   "name": "Burnt Ends Bakery",
+   "city": "Singapore",
+   "area": "Dempsey",
+   "address": "7 Dempsey Rd, #01-01, Singapore 249671",
+   "lat": 1.3045,
+   "lng": 103.809,
+   "match": 91,
+   "tags": [
+    "pastry",
+    "classic",
+    "viral"
+   ],
+   "why": "A doughnut counter, iced lattes in skull-logo cups, and a black-and-white colonial veranda up in Dempsey.",
+   "order": "iced latte + a doughnut",
+   "insta": "burntends.bakery.sg",
+   "reel": "https://www.instagram.com/p/DfxQyn_MoKe/",
+   "reelBy": "chants_coop",
+   "hours": "Thu-Sun 8am-4pm",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Burnt%20Ends%20Bakery%207%20Dempsey%20Rd%20Singapore%20249671"
+  },
+  {
+   "id": "reel-DgfMEsvsxli",
+   "name": "Watcha Matcha",
+   "city": "Singapore",
+   "area": "Telok Ayer",
+   "address": "15 & 16 Stanley Street, Singapore 068734",
+   "lat": 1.2804613,
+   "lng": 103.8479649,
+   "match": 93,
+   "tags": [
+    "matcha",
+    "design",
+    "viral"
+   ],
+   "why": "A pick-your-origin matcha bar on Stanley St, reel-famous from opening day: stone mills, raw concrete, hanok warmth.",
+   "order": "Core Matcha, origin of your choosing",
+   "insta": "watchamatcha.sg",
+   "reel": "https://www.instagram.com/reel/DgfMEsvsxli/",
+   "reelBy": "bakeneatdiary",
+   "hours": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Watcha%20Matcha%2015%20Stanley%20Street%20Singapore"
+  }
+ ]
+}

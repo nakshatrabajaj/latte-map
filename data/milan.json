@@ -1,0 +1,244 @@
+{
+ "city": "Milan",
+ "slug": "milan",
+ "country": "Italy",
+ "center": [
+  45.4642,
+  9.19
+ ],
+ "aliases": [
+  "milan",
+  "milano",
+  "brera"
+ ],
+ "cafes": [
+  {
+   "id": "milan-loste",
+   "name": "Loste Café",
+   "area": "Risorgimento / Porta Monforte",
+   "address": "Via Francesco Guicciardini 3, 20129 Milano",
+   "lat": 45.4671,
+   "lng": 9.2088,
+   "rating": 4.4,
+   "match": 96,
+   "tags": [
+    "pastry",
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "Ex-Noma pastry chef, Copenhagen-level cardamom buns and a pared-back room. Milan's most reel-famous Scandi bakery-cafe.",
+   "order": "double-shot iced latte + cardamom bun",
+   "insta": "https://www.instagram.com/lostecafe",
+   "reel": "https://www.instagram.com/reel/DX17-8AITR5/",
+   "reelBy": "kaylajag",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Loste+Caf%C3%A9+Via+Francesco+Guicciardini+3+Milano",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "milan-orsonero",
+   "name": "Orsonero Coffee",
+   "area": "Porta Venezia",
+   "address": "Via Giuseppe Broggi 15, 20129 Milano",
+   "lat": 45.4777,
+   "lng": 9.2113,
+   "rating": 4.7,
+   "match": 92,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Milan's specialty pioneer: precise double shots, pristine milk and a gallery-spare room. Iced lattes made without a blink.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/p/DebZLzQIuX0/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Orsonero+Coffee+Via+Giuseppe+Broggi+15+Milano",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "milan-marchesi",
+   "name": "Marchesi 1824 (Galleria)",
+   "area": "Duomo / Galleria",
+   "address": "Galleria Vittorio Emanuele II, 20121 Milano",
+   "lat": 45.4656,
+   "lng": 9.1901,
+   "rating": 4.3,
+   "match": 91,
+   "tags": [
+    "classic",
+    "pastry",
+    "design"
+   ],
+   "why": "Prada-owned 1824 salon above the Galleria: mint-green velvet, impeccable mignon pastries and old-world fashion-house polish.",
+   "order": "caffè shakerato, no sugar + praline",
+   "insta": null,
+   "reel": "https://www.instagram.com/p/DVGMvbajFuD/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Pasticceria+Marchesi+Galleria+Vittorio+Emanuele+II+Milano",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "milan-cafezal",
+   "name": "Cafezal Specialty Coffee",
+   "area": "Brera",
+   "address": "Via Solferino 27, 20121 Milano",
+   "lat": 45.4786,
+   "lng": 9.1883,
+   "rating": 4.7,
+   "match": 90,
+   "tags": [
+    "espresso",
+    "design",
+    "pastry"
+   ],
+   "why": "Brera micro-roastery in warm wood and steel: single-origin espresso and proper iced drinks from people who roast in-house.",
+   "order": "double-shot iced latte, single origin",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DXPBHOnMJ0Y/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cafezal+Via+Solferino+27+Milano",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "milan-mokos-matcha",
+   "name": "Moko's Matcha",
+   "area": "Brera / Moscova",
+   "address": "Via della Moscova 7, 20121 Milano",
+   "lat": 45.4759,
+   "lng": 9.1938,
+   "rating": 4.5,
+   "match": 89,
+   "tags": [
+    "matcha",
+    "design",
+    "viral"
+   ],
+   "why": "Hand-whisked ceremonial Uji matcha at a sleek little bar off Moscova, Milan's answer to Jade in Madrid.",
+   "order": "iced ceremonial matcha latte",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DCE7ETqIohQ/",
+   "reelBy": "mokosmatcha",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Moko%27s+Matcha+Via+della+Moscova+7+Milano",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "milan-pave",
+   "name": "Pavé",
+   "area": "Porta Venezia / Repubblica",
+   "address": "Via Felice Casati 27, 20124 Milano",
+   "lat": 45.4791,
+   "lng": 9.2026,
+   "rating": 4.4,
+   "match": 87,
+   "tags": [
+    "pastry",
+    "espresso"
+   ],
+   "why": "Cult laboratory-bakery with Milan's best croissants and lievitati, in a rustic-chic room that feels like Natif gone Italian.",
+   "order": "iced latte + pistachio croissant",
+   "insta": "https://www.instagram.com/pavemilano",
+   "reel": "https://www.instagram.com/reel/CWVB2bgACOf/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Pav%C3%A9+Via+Felice+Casati+27+Milano",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "milan-nowhere",
+   "name": "Nowhere Coffee & Community",
+   "area": "Ticinese",
+   "address": "Via Vetere 14, 20123 Milano",
+   "lat": 45.456,
+   "lng": 9.1817,
+   "rating": 4.3,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "design",
+    "pastry"
+   ],
+   "why": "Minimal Ticinese roaster-bistrot with its own bakery around the corner: serious espresso, zero classic-bar stuffiness.",
+   "order": "double-shot iced latte, skim",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Nowhere+Coffee+Via+Vetere+14+Milano",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "milan-cova",
+   "name": "Cova Montenapoleone",
+   "area": "Quadrilatero della Moda",
+   "address": "Via Monte Napoleone 8, 20121 Milano",
+   "lat": 45.4682,
+   "lng": 9.1955,
+   "rating": 4.4,
+   "match": 84,
+   "tags": [
+    "classic",
+    "pastry",
+    "design"
+   ],
+   "why": "The 1817 grande dame of the fashion district: chandeliers, marble counter and an elegant shakerato between the showrooms.",
+   "order": "caffè shakerato, unsweetened",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cova+Montenapoleone+Via+Monte+Napoleone+8+Milano",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "milan-cafe-kitsune",
+   "name": "Café Kitsuné Milano",
+   "area": "Cordusio",
+   "address": "Piazza Cordusio 2, 20121 Milano",
+   "lat": 45.4652,
+   "lng": 9.1867,
+   "rating": 3.6,
+   "match": 82,
+   "tags": [
+    "design",
+    "matcha",
+    "viral"
+   ],
+   "why": "Maison Kitsuné's polished corner on Cordusio: fashion-brand interiors, matcha and photogenic espresso. Style first, coffee second.",
+   "order": "iced matcha latte",
+   "insta": "https://www.instagram.com/cafekitsune",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Kitsun%C3%A9+Piazza+Cordusio+2+Milano",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "milan-matchatelier",
+   "name": "Matchatelier",
+   "area": "Paolo Sarpi (Chinatown)",
+   "address": "Via Paolo Sarpi 50, 20154 Milano",
+   "lat": 45.4814,
+   "lng": 9.1727,
+   "rating": 4.3,
+   "match": 78,
+   "tags": [
+    "matcha",
+    "pastry"
+   ],
+   "why": "Tiny Paolo Sarpi atelier whisking specialty-grade matcha into lattes, gelato and desserts. New, niche and quietly going viral.",
+   "order": "iced matcha latte, lightly sweet",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Matchatelier+Via+Paolo+Sarpi+50+Milano",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

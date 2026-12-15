@@ -1,0 +1,194 @@
+{
+ "city": "Providence",
+ "slug": "providence",
+ "country": "USA",
+ "center": [
+  41.824,
+  -71.4128
+ ],
+ "aliases": [
+  "providence",
+  "rhode island"
+ ],
+ "cafes": [
+  {
+   "id": "providence-ceremony",
+   "name": "Ceremony",
+   "area": "South Main / College Hill",
+   "address": "121 South Main St, Providence, RI 02903",
+   "lat": 41.8241,
+   "lng": -71.4071,
+   "rating": null,
+   "match": 94,
+   "tags": [
+    "matcha",
+    "design",
+    "wellness"
+   ],
+   "why": "Modern tea house beloved by the Brown/RISD crowd — hand-whisked ceremonial matcha and a zero-proof bar.",
+   "order": "iced matcha latte, hand-whisked, your milk",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DU79kf1ANs6/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ceremony%20121%20South%20Main%20St%2C%20Providence%2C%20RI%2002903",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "providence-ellies",
+   "name": "Ellie's",
+   "area": "Downtown",
+   "address": "250 Westminster St, Providence, RI 02903",
+   "lat": 41.8227,
+   "lng": -71.4127,
+   "rating": null,
+   "match": 91,
+   "tags": [
+    "pastry",
+    "design",
+    "classic"
+   ],
+   "why": "Parisian-inspired patisserie in its chic Westminster Street home — macarons, croissants, proper espresso.",
+   "order": "double-shot iced latte + a croissant",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DfBVFdgk30x/",
+   "reelBy": "sweettreatsbakery960",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ellie%27s%20250%20Westminster%20St%2C%20Providence%2C%20RI%2002903",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "providence-bolt-coffee",
+   "name": "Bolt Coffee",
+   "area": "Downtown",
+   "address": "61 Washington St, Providence, RI 02903",
+   "lat": 41.824,
+   "lng": -71.4137,
+   "rating": null,
+   "match": 90,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "PVD's minimalist flagship — a long pour-over bar, house-roasted espresso, the serious cup downtown.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "boltcoffeeco",
+   "reel": "https://www.instagram.com/reel/DfINFbGzWTH/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Bolt%20Coffee%2061%20Washington%20St%2C%20Providence%2C%20RI%2002903",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "providence-nitro-bar",
+   "name": "The Nitro Bar",
+   "area": "West Side / Broadway",
+   "address": "228 Broadway, Providence, RI 02903",
+   "lat": 41.8207,
+   "lng": -71.425,
+   "rating": null,
+   "match": 89,
+   "tags": [
+    "viral",
+    "design",
+    "matcha"
+   ],
+   "why": "Rhode Island's cult coffee brand — nitro lattes, matcha, and a Broadway storefront built for the feed.",
+   "order": "iced vanilla nitro latte or an iced matcha",
+   "insta": "thenitrobar",
+   "reel": "https://www.instagram.com/reel/DdexLHRhHAY/",
+   "reelBy": "rhodeislandrestaurants",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=The%20Nitro%20Bar%20228%20Broadway%2C%20Providence%2C%20RI%2002903",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "providence-cafe-pearl-risd",
+   "name": "Cafe Pearl (Bolt Coffee at RISD Museum)",
+   "area": "College Hill / RISD",
+   "address": "20 N Main St, Providence, RI 02903",
+   "lat": 41.8265,
+   "lng": -71.4077,
+   "rating": null,
+   "match": 82,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Bolt espresso inside the RISD Museum — literally gallery-minimal, coffee between the collections.",
+   "order": "iced latte, skim, before the galleries",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DXb1P_njjjf/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Pearl%20%28Bolt%20Coffee%20at%20RISD%20Museum%29%2020%20N%20Main%20St%2C%20Providence%2C%20RI%2002903",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "providence-daves-coffee",
+   "name": "Dave's Coffee",
+   "area": "South Main / Fox Point",
+   "address": "341 S Main St, Providence, RI 02903",
+   "lat": 41.8215,
+   "lng": -71.4044,
+   "rating": null,
+   "match": 82,
+   "tags": [
+    "espresso",
+    "classic"
+   ],
+   "why": "RI roaster's clean-lined South Main cafe — famous coffee-milk syrup and dependable espresso.",
+   "order": "double-shot iced latte with maple",
+   "insta": "davescoffee",
+   "reel": "https://www.instagram.com/reel/DOQqgj0Dpf-/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Dave%27s%20Coffee%20341%20S%20Main%20St%2C%20Providence%2C%20RI%2002903",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "providence-plant-city",
+   "name": "Plant City",
+   "area": "Fox Point / Riverfront",
+   "address": "334 South Water St, Providence, RI 02903",
+   "lat": 41.8208,
+   "lng": -71.4043,
+   "rating": null,
+   "match": 81,
+   "tags": [
+    "wellness",
+    "design"
+   ],
+   "why": "Matthew Kenney's plant-based food hall on the river — polished, Pura Vida-style wellness energy all day.",
+   "order": "oat matcha latte + a smoothie bowl",
+   "insta": "plantcitypvd",
+   "reel": "https://www.instagram.com/reel/DRfyzx1lKFD/",
+   "reelBy": "vegnews",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Plant%20City%20334%20South%20Water%20St%2C%20Providence%2C%20RI%2002903",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "providence-seven-stars",
+   "name": "Seven Stars Bakery",
+   "area": "Hope Street / East Side",
+   "address": "820 Hope St, Providence, RI 02906",
+   "lat": 41.8496,
+   "lng": -71.3951,
+   "rating": null,
+   "match": 80,
+   "tags": [
+    "pastry",
+    "classic"
+   ],
+   "why": "East Side institution for artisan bread and buttery pastry — warm wood, real bakers, zero pretense.",
+   "order": "iced latte + a morning bun",
+   "insta": "sevenstarsbakery",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Seven%20Stars%20Bakery%20820%20Hope%20St%2C%20Providence%2C%20RI%2002906",
+   "anchor": false,
+   "price": "$"
+  }
+ ]
+}

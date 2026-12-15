@@ -1,0 +1,245 @@
+{
+ "city": "Mumbai",
+ "slug": "mumbai",
+ "country": "India",
+ "center": [
+  19.076,
+  72.8777
+ ],
+ "aliases": [
+  "mumbai",
+  "bombay",
+  "bandra"
+ ],
+ "cafes": [
+  {
+   "id": "mumbai-subko",
+   "name": "Subko Coffee Roasters & Bakehouse",
+   "area": "Bandra West",
+   "address": "Ground Floor, Mary Lodge, 21A Chapel Rd, Ranwar, Bandra West, Mumbai 400050",
+   "lat": 19.0531629,
+   "lng": 72.83002,
+   "rating": 4.5,
+   "match": 96,
+   "tags": [
+    "design",
+    "espresso",
+    "pastry",
+    "viral"
+   ],
+   "why": "A restored Ranwar bungalow turned craft roastery-bakehouse: SCA 85+ espresso, serious viennoiserie, and Mumbai's most reeled-about counter.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "subkocoffee",
+   "reel": "https://www.instagram.com/reel/DY9eVOUuT15/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Subko%20Mary%20Lodge%2C%2021A%20Chapel%20Rd%2C%20Bandra%20West%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "mumbai-mokai",
+   "name": "Mokai",
+   "area": "Pali Hill, Bandra West",
+   "address": "600 Hill Crest Building, Ground Floor, Ambedkar Rd, Pali Naka, Bandra West, Mumbai 400050",
+   "lat": 19.0633484,
+   "lng": 72.8295262,
+   "rating": 4.3,
+   "match": 92,
+   "tags": [
+    "design",
+    "matcha",
+    "espresso",
+    "viral"
+   ],
+   "why": "Japanese-minimal Mokai 2.0 with a floating matcha bar; ceremonial matcha and specialty coffee in Bandra's prettiest room of the moment.",
+   "order": "double-shot iced latte or iced matcha, unsweetened",
+   "insta": "mokaiindia",
+   "reel": "https://www.instagram.com/reel/DaXi42msZK7/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Mokai%20Cafe%20Pali%20Hill%2C%20Hill%20Crest%2C%20Ambedkar%20Rd%2C%20Bandra%20West%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "mumbai-araku",
+   "name": "ARAKU Coffee",
+   "area": "Colaba",
+   "address": "Sunny House, Mandlik Rd, Apollo Bandar, Colaba, Mumbai 400001",
+   "lat": 18.9221547,
+   "lng": 72.8324877,
+   "rating": 4.2,
+   "match": 90,
+   "tags": [
+    "design",
+    "espresso",
+    "wellness"
+   ],
+   "why": "Seed-to-cup regenerative flagship behind the Taj: Modbar-precise espresso, clean Eastern Ghats beans and gallery-level interiors.",
+   "order": "double-shot iced latte, 'seriously araku'",
+   "insta": "arakucoffee",
+   "reel": "https://www.instagram.com/reel/Dblb1NeNVlg/",
+   "reelBy": "rohanvsfood",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=ARAKU%20Coffee%2C%20Sunny%20House%2C%20Mandlik%20Rd%2C%20Colaba%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "mumbai-blondie",
+   "name": "The Blondie House",
+   "area": "Versova, Andheri West",
+   "address": "27/1 Harmehar Rd, Aram Nagar Part 1, Versova, Andheri West, Mumbai 400061",
+   "lat": 19.1319771,
+   "lng": 72.8145346,
+   "rating": 4.3,
+   "match": 88,
+   "tags": [
+    "design",
+    "matcha",
+    "pastry",
+    "viral"
+   ],
+   "why": "Bastian's new all-day cafe-bakery with a matcha omakase, peach espresso machine and miso-pecan croissant crowns; 2025-26's loudest opening.",
+   "order": "double-shot iced latte + a viennoiserie",
+   "insta": "mumbaiblondie",
+   "reel": "https://www.instagram.com/reel/DdtQEJGNs_0/?hl=en",
+   "reelBy": "mblsuggests",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Blondie%20House%2C%2027/1%20Harmehar%20Rd%2C%20Aram%20Nagar%2C%20Versova%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "mumbai-lafolie",
+   "name": "La Folie",
+   "area": "Kala Ghoda, Fort",
+   "address": "No. 16, Commerce House, Rope Walk Ln, Kala Ghoda, Fort, Mumbai 400001",
+   "lat": 18.9285528,
+   "lng": 72.832369,
+   "rating": 4.2,
+   "match": 86,
+   "tags": [
+    "pastry",
+    "design",
+    "classic"
+   ],
+   "why": "Jewel-box French patisserie and bean-to-bar chocolate in the arts district; Paris-trained tarts and entremets with proper coffee.",
+   "order": "iced latte + a patisserie tart",
+   "insta": "lafolieindia",
+   "reel": "https://www.instagram.com/reel/DNmO-Mnv8ha/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=La%20Folie%2C%20Commerce%20House%2C%20Rope%20Walk%20Ln%2C%20Kala%20Ghoda%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "mumbai-greysoul",
+   "name": "Grey Soul Coffee Roasters",
+   "area": "Pali Village, Bandra West",
+   "address": "Dr Ambedkar Rd, opp. Zig Zag Road, Pali Village, Bandra West, Mumbai 400050",
+   "lat": 19.0648058,
+   "lng": 72.8299113,
+   "rating": 4.5,
+   "match": 85,
+   "tags": [
+    "design",
+    "espresso"
+   ],
+   "why": "Stark, modern in-house roastery with an espresso bar and a slow bar; every cup comes with origin and roast cards. Very La Cabra energy.",
+   "order": "double-shot iced latte, single-origin",
+   "insta": "greysoulcoffee",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Grey%20Soul%20Coffee%20Roasters%2C%20Dr%20Ambedkar%20Rd%2C%20Bandra%20West%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "mumbai-kcroasters",
+   "name": "KCROASTERS by Koinonia",
+   "area": "Chuim Village, Khar West",
+   "address": "6, Chuim Village Rd, Danda, Khar West, Mumbai 400052",
+   "lat": 19.0731907,
+   "lng": 72.8263799,
+   "rating": 4.5,
+   "match": 85,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Pioneer micro-roastery in a wood-lined Chuim Village nook: coffee roasted on site, tight menu, zero brunch-barn noise.",
+   "order": "double-shot iced latte, skim milk",
+   "insta": "kcroasters",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=KCROASTERS%20By%20Koinonia%2C%206%20Chuim%20Village%20Rd%2C%20Khar%20West%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "mumbai-tokyomatcha",
+   "name": "Tokyo Matcha Bar & Cafe",
+   "area": "Ranwar, Bandra West",
+   "address": "Silvilla House, Chapel Rd, St Sebastian Colony, Ranwar, Bandra West, Mumbai 400050",
+   "lat": 19.0528007,
+   "lng": 72.8288095,
+   "rating": 3.9,
+   "match": 80,
+   "tags": [
+    "matcha",
+    "viral"
+   ],
+   "why": "Mumbai's first dedicated matcha bar, steps from Subko: organic ceremonial grades whisked to order in a tiny Japanese-leaning room.",
+   "order": "iced ceremonial matcha latte, unsweetened",
+   "insta": "tokyomatchabar",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Matcha%20Bar%2C%20Silvilla%20House%2C%20Chapel%20Rd%2C%20Bandra%20West%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "mumbai-nandan",
+   "name": "Nandan Coffee",
+   "area": "Kala Ghoda, Fort",
+   "address": "Mulla House, 34 Homi Modi St, Kala Ghoda, Fort, Mumbai 400001",
+   "lat": 18.9316935,
+   "lng": 72.8319298,
+   "rating": 4.4,
+   "match": 79,
+   "tags": [
+    "espresso",
+    "classic"
+   ],
+   "why": "Single-estate Kodaikanal beans in a heritage Fort building; quiet, polished, classics-done-right counter between galleries and Flora Fountain.",
+   "order": "double-shot iced latte, regular milk",
+   "insta": "nandancoffee",
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Nandan%20Coffee%2C%20Mulla%20House%2C%20Homi%20Modi%20St%2C%20Fort%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "mumbai-kalaghodacafe",
+   "name": "Kala Ghoda Cafe",
+   "area": "Kala Ghoda, Fort",
+   "address": "10, Rope Walk Ln, Kala Ghoda, Fort, Mumbai 400001",
+   "lat": 18.9284954,
+   "lng": 72.8322067,
+   "rating": 4.3,
+   "match": 78,
+   "tags": [
+    "design",
+    "classic",
+    "espresso"
+   ],
+   "why": "Skylit gallery-cafe in a heritage lane: house-roasted coffee, baked goods and rotating art. Gallery-minimal Madrid mood, Bombay edition.",
+   "order": "double-shot iced latte, honey",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kala%20Ghoda%20Cafe%2C%2010%20Rope%20Walk%20Ln%2C%20Fort%2C%20Mumbai",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}

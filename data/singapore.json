@@ -1,0 +1,267 @@
+{
+ "city": "Singapore",
+ "slug": "singapore",
+ "country": "Singapore",
+ "center": [
+  1.3521,
+  103.8198
+ ],
+ "aliases": [
+  "singapore",
+  "joo chiat",
+  "tiong bahru",
+  "orchard"
+ ],
+ "cafes": [
+  {
+   "id": "singapore-kings-cart-joo-chiat",
+   "name": "King's Cart Coffee Factory",
+   "area": "Joo Chiat",
+   "address": "328 Joo Chiat Rd, #01-05, Singapore 427585",
+   "lat": 1.3091,
+   "lng": 103.9024,
+   "rating": 4.6,
+   "match": 100,
+   "tags": [
+    "espresso",
+    "pastry",
+    "viral"
+   ],
+   "why": "The Joo Chiat flagship: roastery up front, souffle pancakes and a double-shot iced latte done exactly right.",
+   "order": "double-shot iced latte, regular milk",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DHQSwvJPMvM/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kings%20Cart%20Coffee%20Factory%20328%20Joo%20Chiat%20Rd%2C%20Singapore%20427585",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-arabica-arab-street",
+   "name": "% Arabica",
+   "area": "Arab Street, Kampong Glam",
+   "address": "56 Arab St, Singapore 199753",
+   "lat": 1.3009,
+   "lng": 103.8596,
+   "rating": 4.3,
+   "match": 100,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "% Arabica in a white-on-chrome Kyoto shrine of a shophouse: Slayer espresso, latte art, and Sultan Mosque views outside.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": "https://www.instagram.com/arabicasg/",
+   "reel": "https://www.instagram.com/reel/DV2PC2FE-Qg/?hl=en",
+   "reelBy": "elfqinkopi",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=%25%20Arabica%20Singapore%20Arab%20Street%2056%20Arab%20St%2C%20Singapore%20199753",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-kings-cart-bishan",
+   "name": "King's Cart Coffee (Bishan Library)",
+   "area": "Bishan",
+   "address": "5 Bishan Pl, Level 1, Singapore 579841",
+   "lat": 1.3498,
+   "lng": 103.8487,
+   "rating": 4.7,
+   "match": 100,
+   "tags": [
+    "espresso",
+    "classic"
+   ],
+   "why": "A second Kings Cart pin: the calm Bishan Public Library outlet, same roast and iced latte with a reading-room hush.",
+   "order": "double-shot iced latte, regular milk",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/Cxy6yi7yY7F/",
+   "reelBy": "danielfooddiary",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kings%20Cart%20Coffee%20Bishan%205%20Bishan%20Pl%2C%20Singapore%20579841",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-ralphs-coffee",
+   "name": "Ralph's Coffee",
+   "area": "The Shoppes at Marina Bay Sands",
+   "address": "2 Bayfront Ave, #01-72 The Shoppes at Marina Bay Sands, Singapore 018972",
+   "lat": 1.2840209,
+   "lng": 103.8588683,
+   "rating": null,
+   "match": 100,
+   "tags": [
+    "classic",
+    "design",
+    "espresso"
+   ],
+   "why": "Ralph Lauren's forest-green corner at the Shoppes since 2023: mahogany, marble, an SG-only coffee soft serve and canal-side people-watching.",
+   "order": "double-shot iced latte",
+   "insta": "ralphscoffee",
+   "reel": "https://www.instagram.com/reel/DQPFrSODyiR/",
+   "reelBy": "ithinkfood",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Ralph%27s%20Coffee%20The%20Shoppes%20at%20Marina%20Bay%20Sands%202%20Bayfront%20Ave%20Singapore",
+   "anchor": true,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-apartment-coffee",
+   "name": "Apartment Coffee",
+   "area": "Selegie / Rochor",
+   "address": "139 Selegie Rd, #01-01, Singapore 188309",
+   "lat": 1.3028,
+   "lng": 103.8499,
+   "rating": 4.6,
+   "match": 96,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "Gallery-minimal like VNT Madrid and ranked Asia's best coffee shop in 2025: pale light, single origins, baristas who talk beans.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DYxKc09PiVl/",
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Apartment%20Coffee%20139%20Selegie%20Rd%2C%20Singapore%20188309",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-hvala",
+   "name": "Hvala",
+   "area": "Bugis / City Hall",
+   "address": "333 North Bridge Rd, #01-11 Odeon 333, Singapore 188721",
+   "lat": 1.2962,
+   "lng": 103.8536,
+   "rating": 4.1,
+   "match": 93,
+   "tags": [
+    "matcha",
+    "design",
+    "pastry",
+    "viral"
+   ],
+   "why": "Japanese tea-house minimalism, Jade-style: ceremonial-grade matcha whisked to order, wagashi and a serene timber counter.",
+   "order": "iced matcha latte, unsweetened",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DaHYwtPiTXD/",
+   "reelBy": "hvala_sg",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Hvala%20Odeon%20333%20North%20Bridge%20Rd%2C%20Singapore%20188721",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-alchemist",
+   "name": "Alchemist",
+   "area": "Orchard",
+   "address": "260 Orchard Rd, #01-ORA The Heeren, Singapore 238855",
+   "lat": 1.3023,
+   "lng": 103.8376,
+   "rating": 4.2,
+   "match": 92,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "ACID-grade industrial chrome and concrete on Orchard: a steel brew bar pulling exacting double shots for the fashion crowd.",
+   "order": "double-shot iced latte, skim milk",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Alchemist%20The%20Heeren%20260%20Orchard%20Rd%2C%20Singapore%20238855",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-tiong-bahru-bakery",
+   "name": "Tiong Bahru Bakery",
+   "area": "Tiong Bahru",
+   "address": "56 Eng Hoon St, #01-70, Singapore 160056",
+   "lat": 1.2845,
+   "lng": 103.8337,
+   "rating": 4.3,
+   "match": 90,
+   "tags": [
+    "pastry",
+    "viral",
+    "classic"
+   ],
+   "why": "Singapore's croissant institution, flagship rebuilt Sept 2025: kouign amann, grab-and-go patisserie and Le Petit Four energy.",
+   "order": "iced latte + kouign amann",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Tiong%20Bahru%20Bakery%2056%20Eng%20Hoon%20St%2C%20Singapore%20160056",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-kurasu",
+   "name": "Kurasu Singapore",
+   "area": "Bras Basah / Waterloo",
+   "address": "261 Waterloo St, #01-24, Singapore 180261",
+   "lat": 1.2984,
+   "lng": 103.8519,
+   "rating": 4.4,
+   "match": 88,
+   "tags": [
+    "espresso",
+    "design"
+   ],
+   "why": "Kyoto-born minimalism: blond wood, hand-picked brew gear and quietly perfect espresso a short stroll from Bras Basah.",
+   "order": "double-shot iced latte, unsweetened",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Kurasu%20Singapore%20261%20Waterloo%20St%2C%20Singapore%20180261",
+   "anchor": false,
+   "price": "$$"
+  },
+  {
+   "id": "singapore-common-man",
+   "name": "Common Man Coffee Roasters",
+   "area": "Robertson Quay",
+   "address": "22 Martin Rd, #01-00, Singapore 239058",
+   "lat": 1.2919,
+   "lng": 103.8384,
+   "rating": 4.4,
+   "match": 86,
+   "tags": [
+    "espresso",
+    "classic"
+   ],
+   "why": "The city's benchmark roaster since 2013: warm-wood industrial room, house-roasted blends and a reliably excellent iced latte.",
+   "order": "double-shot iced latte, regular milk",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Common%20Man%20Coffee%20Roasters%2022%20Martin%20Rd%2C%20Singapore%20239058",
+   "anchor": false,
+   "price": "$$$"
+  },
+  {
+   "id": "singapore-atlas-coffeehouse",
+   "name": "Atlas Coffeehouse",
+   "area": "Bukit Timah",
+   "address": "6 Duke's Rd, Singapore 268886",
+   "lat": 1.3229,
+   "lng": 103.8119,
+   "rating": 4.2,
+   "match": 85,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "Airy concrete-and-brass corner cafe by the Botanic Gardens: in-house roasts, butterscotch banana bread and weekend queues.",
+   "order": "double-shot iced latte, skim milk",
+   "insta": null,
+   "reel": null,
+   "reelBy": null,
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Atlas%20Coffeehouse%206%20Duke%27s%20Rd%2C%20Singapore%20268886",
+   "anchor": false,
+   "price": "$$"
+  }
+ ]
+}
