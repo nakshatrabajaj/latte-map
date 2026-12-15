@@ -136,6 +136,28 @@
    "gmaps": "https://www.google.com/maps/search/?api=1&query=Sancha%20Matcha%20Westfield%20London%20White%20City"
   },
   {
+   "id": "reel-Dgm0TRaMCgs",
+   "name": "VAXX Bakery & Specialty Coffee",
+   "city": "London",
+   "area": "Battersea",
+   "address": "312-314 Battersea Park Road, London SW11 3BX",
+   "lat": 51.4713118,
+   "lng": -0.1689194,
+   "match": 90,
+   "tags": [
+    "pastry",
+    "espresso",
+    "matcha"
+   ],
+   "why": "Battersea's new in-house bakery and roastery: pistachio-cream cardamom buns, seasonal espresso, matcha and hojicha, bright room.",
+   "order": "double-shot iced latte + pistachio cream cardamom bun",
+   "insta": "vaxx_coffee",
+   "reel": "https://www.instagram.com/reel/Dgm0TRaMCgs/",
+   "reelBy": "whereistal",
+   "hours": "Mon-Fri 7am-5pm, Sat-Sun 8am-5pm",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=VAXX%20Bakery%20%26%20Specialty%20Coffee%20312-314%20Battersea%20Park%20Road%20London%20SW11%203BX"
+  },
+  {
    "id": "reel-DfZCSxXR9WW",
    "name": "Café Rei",
    "city": "Madrid",
