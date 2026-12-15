@@ -415,6 +415,10 @@ h1{font-family:var(--f-body)!important;font-size:12px!important;letter-spacing:.
 #addbtn{position:fixed!important;left:18px!important;right:18px!important;bottom:calc(env(safe-area-inset-bottom,0px) + 16px)!important;width:auto!important;height:56px!important;border-radius:999px!important;font-size:17px!important;display:flex!important;align-items:center;justify-content:center;gap:8px;z-index:35}
 #addbtn .lbl{display:inline!important}
 footer{display:none!important}
+/* swipes: up and down always scroll the page, wherever the finger lands.
+   On the map a sideways drag moves it and two fingers zoom it. */
+#dock{touch-action:auto!important}
+#map{touch-action:pan-y!important}
 }
 
 @media (max-width:720px){
@@ -973,6 +977,14 @@ mapEl.addEventListener("pointermove",function(e){
   var ps=Object.values(pointers);
   var rect=stageRect||measureStage();
   if(ps.length===1 && panStart){
+    if(!panStart.live){
+      // a finger has to move a little before the map follows, and on phones an
+      // up/down swipe is left to the page so it scrolls instead of moving the map
+      var mx=e.clientX-panStart.x, my=e.clientY-panStart.y;
+      if(Math.abs(mx)<8 && Math.abs(my)<8) return;
+      if(e.pointerType==="touch" && isPhone() && Math.abs(my)>Math.abs(mx)) return;
+      panStart.live=true; panStart.x=e.clientX; panStart.y=e.clientY;
+    }
     var dx=(e.clientX-panStart.x)/rect.width*VB.w;
     var dy=(e.clientY-panStart.y)/rect.height*VB.h;
     VB.x=panStart.vb.x-dx; VB.y=panStart.vb.y-dy; setViewBox();
@@ -990,6 +1002,8 @@ mapEl.addEventListener("pointermove",function(e){
   }
 });
 function endPointer(e){
+  // the page took this swipe to scroll: put the map back where it was
+  if(e.type==="pointercancel" && panStart && Object.keys(pointers).length===1){ VB.x=panStart.vb.x; VB.y=panStart.vb.y; setViewBox(); }
   delete pointers[e.pointerId];
   if(Object.keys(pointers).length===0){ panStart=null; pinchStart=null; mapEl.classList.remove("panning"); mapEl.classList.remove("gesturing"); }
 }
