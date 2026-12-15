@@ -425,6 +425,7 @@ button,a{touch-action:manipulation}
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     <input id="citysearch" type="search" placeholder="Search any city — Madrid, Boston, Istanbul…" autocomplete="off" enterkeyhint="search">
   </div>
+  <button id="addbtn" type="button" aria-label="Add a spot"><span aria-hidden="true">+</span><span class="lbl"> Add a spot</span></button>
   </div>
   <div id="suggest" hidden></div>
   <div class="cityChips" id="cityChips"></div>
@@ -438,6 +439,39 @@ button,a{touch-action:manipulation}
 <div id="sheetback"></div>
 <section id="sheet" role="dialog" aria-modal="true" aria-label="Cafe details"><div class="grab" aria-hidden="true"></div><div id="sheetbody"></div></section>
 
+<div id="overlay">
+  <div id="addmodal" role="dialog" aria-modal="true" aria-labelledby="addtitle">
+    <h2 id="addtitle">Add one of your spots</h2>
+    <p class="sub">Found somewhere that&rsquo;s so you? This opens an email with the details filled in. Send it, and the spot joins the map within a day. It shows on this phone straight away.</p>
+    <div>
+      <label for="f-name">Cafe name *</label>
+      <input id="f-name" type="text" placeholder="e.g. The quiet place with the good cinnamon roll">
+    </div>
+    <div class="modalrow">
+      <div>
+        <label for="f-city">City *</label>
+        <input id="f-city" type="text" placeholder="Madrid">
+      </div>
+      <div>
+        <label for="f-area">Neighborhood</label>
+        <input id="f-area" type="text" placeholder="Malasa&ntilde;a">
+      </div>
+    </div>
+    <div>
+      <label for="f-note">Why it&rsquo;s good</label>
+      <textarea id="f-note" placeholder="the iced latte, the window seat, the playlist&hellip;"></textarea>
+    </div>
+    <div>
+      <label for="f-link">Google Maps or Instagram link (optional)</label>
+      <input id="f-link" type="url" placeholder="https://maps.app.goo.gl/&hellip;">
+    </div>
+    <p id="addnote" hidden></p>
+    <div class="modalactions">
+      <button id="cancelspot">Cancel</button>
+      <button id="savespot">Email it to the map</button>
+    </div>
+  </div>
+</div>
 
 <footer>Hand-picked, then argued over. Gold hearts are the <em>house favorites</em>.<span id="reelnote" hidden></span></footer>
 </div>
@@ -1107,6 +1141,50 @@ function renderAll(){
   renderMap();
 }
 
+/* ----------------------- add a spot ----------------------- */
+var overlay=$("overlay");
+$("addbtn").addEventListener("click",function(){
+  $("f-city").value = S.cityData ? S.cityData.city : "";
+  note(null);
+  overlay.classList.add("on");
+  setTimeout(function(){ $("f-name").focus(); },50);
+});
+$("cancelspot").addEventListener("click",function(){ overlay.classList.remove("on"); });
+overlay.addEventListener("click",function(e){ if(e.target===overlay) overlay.classList.remove("on"); });
+function note(msg,err){
+  var n=$("addnote");
+  if(!msg){ n.hidden=true; return; }
+  n.hidden=false; n.textContent=msg; n.className=err?"err":"";
+}
+/* The spot goes out as an email to the map's inbox; the daily sweep pins it.
+   It also shows on this phone right away. */
+var INBOX = ["nakshatrabajaj.bp+map","gmail.com"].join("@");
+$("savespot").addEventListener("click",function(){
+  var name=$("f-name").value.trim(), city=$("f-city").value.trim();
+  if(!name||!city){ note("A name and a city — that’s all it needs.",true); return; }
+  var spot={
+    name:name, city:city, area:$("f-area").value.trim(),
+    note:$("f-note").value.trim(), link:$("f-link").value.trim()||null,
+    ts:Date.now(), lat:null, lng:null
+  };
+  var body=["Cafe: "+spot.name,"City: "+spot.city];
+  if(spot.area) body.push("Neighborhood: "+spot.area);
+  if(spot.note) body.push("Why: "+spot.note);
+  if(spot.link) body.push("Link: "+spot.link);
+  body.push("","Sent from the latte map's Add a spot button.");
+  var href="mailto:"+INBOX+"?subject="+encodeURIComponent("Latte map spot: "+spot.name+", "+spot.city)+"&body="+encodeURIComponent(body.join("\n"));
+  localSpot(spot);
+  overlay.classList.remove("on");
+  $("f-name").value=""; $("f-area").value=""; $("f-note").value=""; $("f-link").value="";
+  if(S.cityData) renderAll();
+  window.location.href=href;
+});
+function localSpot(spot){
+  var local=lsGet("pil-localspots",[]);
+  spot._id="local"+Date.now(); local.push(spot); lsSet("pil-localspots",local);
+  S.spots=S.spots.concat([spot]);
+}
+S.spots = S.spots.concat(lsGet("pil-localspots",[]));
 })();
 </script>
 
