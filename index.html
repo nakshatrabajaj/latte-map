@@ -578,7 +578,21 @@ fetch("data/reels.json").then(function(r){ return r.ok ? r.json() : null; }).the
   buildCityChips();
   renderReelNote();
   if(S.cityData) renderAll();
+  try{ window.dispatchEvent(new Event("latte-reels")); }catch(e){}
 }).catch(function(){});
+
+/* how many spots a city page shows: its cafes, plus reel cafes that aren't already on it, plus spots added on this device.
+   With the city's own data it is exact; without it, reels that name a cafe are taken as already on the page. */
+function cityCount(c, data){
+  var names=[norm(c.city)].concat((c.aliases||[]).map(norm));
+  var mine=S.reels.filter(function(r){ return names.indexOf(norm(r.city))>=0; }), n;
+  if(data && data.cafes){
+    var cafes=data.cafes;
+    n=cafes.length+mine.filter(function(r){ return !cafes.some(function(cf){ return r.cafeId ? r.cafeId===cf.id : norm(r.name)===norm(cf.name); }); }).length;
+  } else n=(c.count||0)+mine.filter(function(r){ return !r.cafeId; }).length;
+  return n+S.spots.filter(function(sp){ return names.indexOf(norm(sp.city))>=0; }).length;
+}
+window.__latteCount=cityCount;
 
 function reelNudge(c){
   // a small lift for cafes that share tags with the reels; the 100s are left alone
@@ -689,7 +703,7 @@ function renderSuggest(q){
   hits.slice(0,8).forEach(function(c){
     var b=document.createElement("button"); b.type="button";
     var n=document.createElement("span"); n.textContent=c.city;
-    var k=document.createElement("span"); k.className="country"; k.textContent=c.country+" · "+c.count+" picks";
+    var k=document.createElement("span"); k.className="country"; k.textContent=c.country+" · "+cityCount(c)+" picks";
     b.appendChild(n); b.appendChild(k);
     b.addEventListener("click",function(){ suggest.hidden=true; searchInput.value=c.city; goCity(c.slug); });
     suggest.appendChild(b);
@@ -1513,12 +1527,31 @@ function layout(h){
   var fs=Math.max(10.5,Math.min(17,16*(arc-10)/widest));
   spans.forEach(function(s,i){ s.style.fontSize=fs.toFixed(1)+"px"; s.style.transform="rotate("+(i*step)+"deg) translateY(-"+R+"px) translateX(-50%) translateY(-50%)"; });
 }
+var RMo=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches, exact={}, exactT=null, shownN={};
+function replay(el,cls){ if(RMo) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
+function digits(n){ return String(n).split("").map(function(d,k){ return '<i style="animation-delay:'+(k*55)+'ms">'+d+'</i>'; }).join(""); }
+function countOf(c){ return exact[c.slug]!=null ? exact[c.slug] : (window.__latteCount?window.__latteCount(c):c.count); }
+function setCount(c){
+  var meta=root.querySelector("#sc-meta"), n=countOf(c);
+  meta.innerHTML=(c.country?esc(c.country)+" · ":"")+'<span class="num" aria-label="'+n+'">'+digits(n)+'</span> spots worth the trip';
+  replay(meta.querySelector(".num"),"pop"); shownN[c.slug]=n;
+}
+function checkExact(c){
+  clearTimeout(exactT); if(exact[c.slug]!=null) return;
+  exactT=setTimeout(function(){
+    fetch("data/"+c.slug+".json").then(function(r){ return r.ok?r.json():null; }).then(function(d){
+      if(!d||!window.__latteCount) return; exact[c.slug]=window.__latteCount(c,d);
+      if(cities[cur]===c && shownN[c.slug]!==exact[c.slug]) setCount(c);
+    }).catch(function(){});
+  },450);
+}
 function show(i){
   var c=cities[i]; if(!c) return;
-  root.querySelector("#sc-big").textContent=c.city;
-  root.querySelector("#sc-meta").textContent=(c.country?c.country+" · ":"")+c.count+" spots worth the trip";
+  var big=root.querySelector("#sc-big"); big.textContent=c.city; replay(big,"swap");
+  setCount(c); checkExact(c);
   root.querySelector("#sc-go").textContent="Open "+c.city;
 }
+window.addEventListener("latte-reels",function(){ if(cur>=0&&cities[cur]) setCount(cities[cur]); });
 function set(){
   wheel.style.transform="rotate("+a+"deg)";
   var n=cities.length, i=((Math.round(-a/step)%n)+n)%n;
@@ -1615,7 +1648,25 @@ sizeStage();
 @keyframes mgOut{to{opacity:0}}
 @keyframes mgBounce{0%,100%{translate:0 0}30%{translate:0 -26px}55%{translate:0 0}72%{translate:0 -9px}}
 @keyframes mgPaw{0%{opacity:0;transform:translateY(0) scale(.6)}30%{opacity:.9}100%{opacity:0;transform:translateY(-120px) scale(1.1)}}
-@media (prefers-reduced-motion:reduce){#mg .face,#mg .face.wag,#mg .bubble,#mg-say{animation:none}#saucer .dog.mg-bounce{animation:none}}
+#mg .bubble .w{display:inline-block;animation:mgWord .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes mgWord{from{opacity:0;filter:blur(6px);transform:translateY(6px)}to{opacity:1;filter:none;transform:none}}
+@media (prefers-reduced-motion:reduce){#mg .face,#mg .face.wag,#mg .bubble,#mg-say,#mg .bubble .w{animation:none}#saucer .dog.mg-bounce{animation:none}}
+
+/* small motion: city name swap, staggered count, heart burst (picked 16-Dec-2026) */
+#sc-big.swap{animation:scSwap .32s cubic-bezier(.2,.7,.2,1)}
+@keyframes scSwap{from{opacity:0;filter:blur(8px);transform:translateY(8px) scale(.97)}to{opacity:1;filter:none;transform:none}}
+#sc-meta .num{display:inline-flex;overflow:hidden;vertical-align:bottom;font-variant-numeric:tabular-nums}
+#sc-meta .num i{font-style:normal;display:inline-block}
+#sc-meta .num.pop i{animation:scDigit .42s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes scDigit{from{opacity:0;filter:blur(4px);transform:translateY(80%)}to{opacity:1;filter:none;transform:none}}
+.lovebtn{position:relative;overflow:visible}
+.lovebtn.pop{animation:lvPop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes lvPop{0%{transform:scale(1)}35%{transform:scale(1.45)}100%{transform:scale(1)}}
+.lv-burst{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none}
+.lv-burst i{position:absolute;left:-3px;top:-3px;width:6px;height:6px;border-radius:50%;background:var(--rose);animation:lvRay .55s ease-out forwards}
+.lv-burst i:nth-child(even){background:var(--gold);width:5px;height:5px}
+@keyframes lvRay{0%{opacity:1;transform:rotate(var(--r)) translateY(0) scale(1)}100%{opacity:0;transform:rotate(var(--r)) translateY(-24px) scale(.4)}}
+@media (prefers-reduced-motion:reduce){#sc-big.swap,#sc-meta .num.pop i,.lovebtn.pop,.lv-burst i{animation:none}.lv-burst{display:none}}
 </style>
 <script id="mars-greet-js">
 (function(){
@@ -1653,8 +1704,9 @@ function styleA(){
       .onfinish=function(){ fly.remove(); o.remove(); d.classList.remove("mg-bounce"); void d.offsetWidth; d.classList.add("mg-bounce"); };
   }
   var w=welcome(); face.classList.add("wag"); paws();
-  bub.innerHTML='<b>'+w[0]+'</b>'+w[1];
-  o.addEventListener("click",finish); timer=setTimeout(finish,2600);
+  var k=0; function words(t){ return t.split(" ").map(function(x){ return '<span class="w" style="animation-delay:'+(450+(k++)*70)+'ms">'+x+'</span>'; }).join(" "); }
+  bub.innerHTML='<b>'+words(w[0])+'</b>'+words(w[1]);
+  o.addEventListener("click",finish); timer=setTimeout(finish,RM?2600:Math.max(2600,450+k*70+1500));
 }
 
 /* Style B: no overlay. Mars bounces in the saucer and talks from a bubble */
@@ -1668,6 +1720,19 @@ function styleB(){
 }
 
 function run(){ ready(function(){ (window.__marsStyle==="B"?styleB:styleA)(); }); }
+
+/* heart burst when a spot is saved */
+document.addEventListener("click",function(e){
+  var b=e.target&&e.target.closest&&e.target.closest(".lovebtn"); if(!b) return;
+  var was=b.getAttribute("aria-pressed")==="true";
+  setTimeout(function(){
+    if(was||b.getAttribute("aria-pressed")!=="true"||RM) return;
+    b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop");
+    var s=document.createElement("span"); s.className="lv-burst";
+    for(var i=0;i<8;i++) s.innerHTML+='<i style="--r:'+(i*45)+'deg"></i>';
+    b.appendChild(s); setTimeout(function(){ s.remove(); },650);
+  },0);
+},true);
 window.__marsGreet={run:run};
 var once=false; try{ once=sessionStorage.getItem("tpil-mars-greeted"); sessionStorage.setItem("tpil-mars-greeted","1"); }catch(e){}
 if(!once&&!window.__marsNoAuto) run();
