@@ -203,6 +203,28 @@
    "gmaps": "https://www.google.com/maps/search/?api=1&query=K%C5%8Dh%C4%AB%20Calle%20de%20Hortaleza%2073%20Madrid"
   },
   {
+   "id": "reel-DgtOz1QudSE",
+   "name": "Noir Coffee Shop (Faubourg-Montmartre)",
+   "city": "Paris",
+   "area": "Faubourg-Montmartre, 9th arr.",
+   "address": "33 Rue Richer, 75009 Paris",
+   "lat": 48.8739964,
+   "lng": 2.3443603,
+   "match": 87,
+   "tags": [
+    "espresso",
+    "design",
+    "classic"
+   ],
+   "why": "Noir's Rue Richer shop in the old entrance to a 19th-century galerie: tiled floors, warm room, Paris-roasted espresso.",
+   "order": "double-shot iced latte",
+   "insta": "noir_coffeeshop",
+   "reel": "https://www.instagram.com/reel/DgtOz1QudSE/",
+   "reelBy": "irfanlivinglife",
+   "hours": "Mon-Fri 8am-6pm, Sat-Sun 9am-6pm",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Noir%20Coffee%20Shop%2033%20Rue%20Richer%2075009%20Paris"
+  },
+  {
    "id": "reel-DfxQyn_MoKe",
    "name": "Burnt Ends Bakery",
    "city": "Singapore",
