@@ -203,6 +203,28 @@
    "gmaps": "https://www.google.com/maps/search/?api=1&query=K%C5%8Dh%C4%AB%20Calle%20de%20Hortaleza%2073%20Madrid"
   },
   {
+   "id": "reel-DfCJwUTIEE7",
+   "name": "RumBabaa",
+   "city": "Mumbai",
+   "area": "Andheri West",
+   "address": "Shop 9, Ground Floor, Remi Commercio, off New Link Rd, opp. Yash Raj Films, Andheri West, Mumbai 400053",
+   "lat": 19.1341962,
+   "lng": 72.8341461,
+   "match": 88,
+   "tags": [
+    "design",
+    "espresso",
+    "viral"
+   ],
+   "why": "A tucked-away Andheri West coffee shop: cosy interiors, hidden reading nooks, a vinyl corner and specialty coffee.",
+   "order": "double-shot iced latte",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/DfCJwUTIEE7/",
+   "reelBy": "hansikagoesto",
+   "hours": "Daily 9am-12am",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=RumBabaa%20Remi%20Commercio%20Andheri%20West%20Mumbai"
+  },
+  {
    "id": "reel-DgtOz1QudSE",
    "name": "Noir Coffee Shop (Faubourg-Montmartre)",
    "city": "Paris",
@@ -223,6 +245,51 @@
    "reelBy": "irfanlivinglife",
    "hours": "Mon-Fri 8am-6pm, Sat-Sun 9am-6pm",
    "gmaps": "https://www.google.com/maps/search/?api=1&query=Noir%20Coffee%20Shop%2033%20Rue%20Richer%2075009%20Paris"
+  },
+  {
+   "id": "reel-Dgv_7Z8y56m",
+   "name": "Autumn Coffee Bar",
+   "city": "Singapore",
+   "area": "Kampong Glam / Bugis",
+   "address": "13 Bussorah St, Singapore 199434",
+   "lat": 1.3011593,
+   "lng": 103.8601126,
+   "match": 90,
+   "tags": [
+    "espresso",
+    "matcha",
+    "pastry",
+    "design"
+   ],
+   "why": "A hidden back-alley bar off Bussorah St by the Spring Coffee team: specialty coffee, matcha, house bakes.",
+   "order": "maple cloud + double chocolate pistachio cookie",
+   "insta": "autumncoffeebar.sg",
+   "reel": "https://www.instagram.com/reel/Dgv_7Z8y56m/",
+   "reelBy": "lesterblur",
+   "hours": "Daily 8:30am-6pm (soft launch)",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Autumn%20Coffee%20Bar%2013%20Bussorah%20St%20Singapore%20199434"
+  },
+  {
+   "id": "reel-DgzbRvTC1MI",
+   "name": "Bastille",
+   "city": "Singapore",
+   "area": "Joo Chiat",
+   "address": "261 Joo Chiat Rd, Singapore 427515",
+   "lat": 1.3104898,
+   "lng": 103.9016795,
+   "match": 91,
+   "tags": [
+    "pastry",
+    "classic",
+    "design"
+   ],
+   "why": "A French boulangerie-patisserie on Joo Chiat Rd: 'no need to go to Paris'. Viennoiserie, tarts and cakes, a short walk from King's Cart.",
+   "order": "iced latte + a croissant or tart",
+   "insta": "bastillesg",
+   "reel": "https://www.instagram.com/reel/DgzbRvTC1MI/",
+   "reelBy": "arlen.ate",
+   "hours": "Wed-Sun 8am-6pm, closed Mon-Tue",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Bastille%20Bakery%20261%20Joo%20Chiat%20Rd%20Singapore%20427515"
   },
   {
    "id": "reel-DfxQyn_MoKe",
@@ -247,6 +314,93 @@
    "gmaps": "https://www.google.com/maps/search/?api=1&query=Burnt%20Ends%20Bakery%207%20Dempsey%20Rd%20Singapore%20249671"
   },
   {
+   "id": "reel-DeV4-qnSqKZ",
+   "name": "Chu and Co",
+   "city": "Singapore",
+   "area": "Serangoon Gardens",
+   "address": "15 Lichfield Rd, Singapore 556835",
+   "lat": 1.3645652,
+   "lng": 103.8700431,
+   "match": 85,
+   "tags": [
+    "pastry",
+    "classic"
+   ],
+   "why": "An unpretentious Serangoon Gardens bakery with alley seating: pastries good enough to be a destination, plus the kopi bomb.",
+   "order": "kopi bomb + a pastry",
+   "insta": "chuand.co",
+   "reel": "https://www.instagram.com/reel/DeV4-qnSqKZ/",
+   "reelBy": "dugongeats",
+   "hours": "Wed-Sun 8:30am-4pm, Mon-Tue 8:30am-2:30pm",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Chu%20and%20Co%2015%20Lichfield%20Rd%20Singapore%20556835"
+  },
+  {
+   "id": "reel-DfMelLCTvAK",
+   "name": "Folk Yard",
+   "city": "Singapore",
+   "area": "Potong Pasir",
+   "address": "51 Upper Serangoon Rd, #01-59 Poiz Centre, Singapore 347697",
+   "lat": 1.3314735,
+   "lng": 103.8686564,
+   "match": 82,
+   "tags": [
+    "pastry",
+    "espresso",
+    "viral"
+   ],
+   "why": "Potong Pasir's sandwich-and-coffee cafe: thick sandwiches, a brioche French toast with orange, pet-friendly, pizzas by night.",
+   "order": "iced latte + French toast",
+   "insta": "folkyard.sg",
+   "reel": "https://www.instagram.com/reel/DfMelLCTvAK/",
+   "reelBy": "arlen.ate",
+   "hours": "Wed-Sat 9am-12am, Sun & Tue 9am-5pm, closed Mon",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Folk%20Yard%20Poiz%20Centre%2051%20Upper%20Serangoon%20Rd%20Singapore"
+  },
+  {
+   "id": "reel-Dfy9uQ8yfFY",
+   "name": "Piccolo by Hei Kim",
+   "city": "Singapore",
+   "area": "Orchard",
+   "address": "14 Scotts Rd, #03-22 Far East Plaza, Singapore 228213",
+   "lat": 1.3072693,
+   "lng": 103.8339443,
+   "match": 78,
+   "tags": [
+    "pastry",
+    "espresso",
+    "viral"
+   ],
+   "why": "A tiny coffee-and-cake counter in Far East Plaza with a much-posted banoffee pie, though the reel's own verdict was 'mid'.",
+   "order": "iced latte + banoffee pie (to judge for yourselves)",
+   "insta": null,
+   "reel": "https://www.instagram.com/reel/Dfy9uQ8yfFY/",
+   "reelBy": "dugongeats",
+   "hours": "Tue-Fri 8:30am-5pm, Sat-Sun 9am-5pm, closed Mon",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Piccolo%20by%20Hei%20Kim%20Far%20East%20Plaza%2014%20Scotts%20Rd%20Singapore"
+  },
+  {
+   "id": "reel-Dgz1OoTOdtJ",
+   "name": "Slow Bakes (Riverside)",
+   "city": "Singapore",
+   "area": "Robertson Quay",
+   "address": "30 Robertson Quay, #01-15 Riverside View, Singapore 238251",
+   "lat": 1.2913015,
+   "lng": 103.8413925,
+   "match": 84,
+   "tags": [
+    "pastry",
+    "classic",
+    "viral"
+   ],
+   "why": "Yishun's cult sourdough bakery, now riverside at Robertson Quay: half loaves, fresh pastries, all-day brunch, pet-friendly terrace.",
+   "order": "iced latte + sourdough toast or a pastry",
+   "insta": "slow.bakes.riverside",
+   "reel": "https://www.instagram.com/reel/Dgz1OoTOdtJ/",
+   "reelBy": "bakeneatdiary",
+   "hours": "Closed Tue (daily hours not confirmed)",
+   "gmaps": "https://www.google.com/maps/search/?api=1&query=Slow%20Bakes%20Riverside%2030%20Robertson%20Quay%20Singapore"
+  },
+  {
    "id": "reel-DgfMEsvsxli",
    "name": "Watcha Matcha",
    "city": "Singapore",
@@ -265,7 +419,7 @@
    "insta": "watchamatcha.sg",
    "reel": "https://www.instagram.com/reel/DgfMEsvsxli/",
    "reelBy": "bakeneatdiary",
-   "hours": null,
+   "hours": "Daily from 10am (Google Maps says to 10pm; a Dec 2026 reel said to 6pm)",
    "gmaps": "https://www.google.com/maps/search/?api=1&query=Watcha%20Matcha%2015%20Stanley%20Street%20Singapore"
   }
  ]
